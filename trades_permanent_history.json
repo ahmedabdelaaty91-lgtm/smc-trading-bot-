@@ -693,6 +693,20 @@
       "highest_price": 0.6595,
       "time": "2026-11-29 14:07",
       "timestamp": 1795961269.0649219
+    },
+    {
+      "symbol": "SEI/USDT",
+      "entry": 0.03764,
+      "sl": 0.03645694,
+      "original_sl": 0.03645694,
+      "tp1": 0.039532896,
+      "tp2": 0.040952568,
+      "amount": 96.98,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.03764,
+      "time": "2026-11-29 14:07",
+      "timestamp": 1795961271.4606357
     }
   ],
   "cooldown_until": 1795559040.8370488
