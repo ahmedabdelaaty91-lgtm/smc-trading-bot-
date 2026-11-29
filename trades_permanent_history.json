@@ -763,6 +763,20 @@
       "highest_price": 182.75,
       "time": "2026-11-29 14:08",
       "timestamp": 1795961282.4821754
+    },
+    {
+      "symbol": "ZRO/USDT",
+      "entry": 1.0958,
+      "sl": 1.058379,
+      "original_sl": 1.058379,
+      "tp1": 1.1556736000000003,
+      "tp2": 1.2005788000000006,
+      "amount": 96.98,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 1.0958,
+      "time": "2026-11-29 14:08",
+      "timestamp": 1795961286.4116893
     }
   ],
   "cooldown_until": 1795559040.8370488
