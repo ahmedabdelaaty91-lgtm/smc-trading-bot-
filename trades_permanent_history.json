@@ -609,6 +609,21 @@
       "timestamp": 1795843920.817759
     }
   ],
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "SOL/USDT",
+      "entry": 71.68,
+      "sl": 70.04962,
+      "original_sl": 70.04962,
+      "tp1": 74.28860800000001,
+      "tp2": 76.24506400000001,
+      "amount": 96.98,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 71.68,
+      "time": "2026-11-29 14:07",
+      "timestamp": 1795961254.1599572
+    }
+  ],
   "cooldown_until": 1795559040.8370488
 }
