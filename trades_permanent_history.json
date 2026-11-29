@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 969.8135746405219,
-  "total_profit_usdt": -30.186425359478108,
+  "current_balance": 965.2241020826949,
+  "total_profit_usdt": -34.77589791730507,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -607,6 +607,22 @@
       "loss": -3.256060782641087,
       "time": "2026-11-28 05:32",
       "timestamp": 1795843920.817759
+    },
+    {
+      "symbol": "ARB/USDT",
+      "entry": 0.1126,
+      "exit": 0.1100794,
+      "loss": -2.1709395026643086,
+      "time": "2026-11-29 22:21",
+      "timestamp": 1795990890.4809308
+    },
+    {
+      "symbol": "NOT/USDT",
+      "entry": 0.0002828,
+      "exit": 0.0002757474,
+      "loss": -2.4185330551626594,
+      "time": "2026-11-29 22:21",
+      "timestamp": 1795990891.701594
     }
   ],
   "open_trades": [
@@ -667,20 +683,6 @@
       "timestamp": 1795961262.7968907
     },
     {
-      "symbol": "ARB/USDT",
-      "entry": 0.1126,
-      "sl": 0.1100794,
-      "original_sl": 0.1100794,
-      "tp1": 0.11663296000000002,
-      "tp2": 0.11965768000000004,
-      "amount": 96.98,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.1126,
-      "time": "2026-11-29 14:07",
-      "timestamp": 1795961266.6559973
-    },
-    {
       "symbol": "SUI/USDT",
       "entry": 0.6595,
       "sl": 0.6445084000000001,
@@ -737,20 +739,6 @@
       "timestamp": 1795961277.5938118
     },
     {
-      "symbol": "NOT/USDT",
-      "entry": 0.0002828,
-      "sl": 0.0002757474,
-      "original_sl": 0.0002757474,
-      "tp1": 0.00029408415999999997,
-      "tp2": 0.00030254728,
-      "amount": 96.98,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.0002828,
-      "time": "2026-11-29 14:07",
-      "timestamp": 1795961279.9531832
-    },
-    {
       "symbol": "TAO/USDT",
       "entry": 182.75,
       "sl": 178.61205999999999,
@@ -779,5 +767,5 @@
       "timestamp": 1795961286.4116893
     }
   ],
-  "cooldown_until": 1795559040.8370488
+  "cooldown_until": 1795998091.701594
 }
