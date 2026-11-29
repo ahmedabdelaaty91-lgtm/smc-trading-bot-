@@ -735,6 +735,20 @@
       "highest_price": 0.2414,
       "time": "2026-11-29 14:07",
       "timestamp": 1795961277.5938118
+    },
+    {
+      "symbol": "NOT/USDT",
+      "entry": 0.0002828,
+      "sl": 0.0002757474,
+      "original_sl": 0.0002757474,
+      "tp1": 0.00029408415999999997,
+      "tp2": 0.00030254728,
+      "amount": 96.98,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.0002828,
+      "time": "2026-11-29 14:07",
+      "timestamp": 1795961279.9531832
     }
   ],
   "cooldown_until": 1795559040.8370488
