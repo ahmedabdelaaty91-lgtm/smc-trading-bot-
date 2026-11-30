@@ -782,6 +782,20 @@
       "highest_price": 0.0414,
       "time": "2026-11-30 07:01",
       "timestamp": 1796022093.7426255
+    },
+    {
+      "symbol": "AVAX/USDT",
+      "entry": 6.571,
+      "sl": 6.386202,
+      "original_sl": 6.386202,
+      "tp1": 6.8666768,
+      "tp2": 7.088434399999999,
+      "amount": 96.26,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 6.571,
+      "time": "2026-11-30 23:04",
+      "timestamp": 1796079878.3107226
     }
   ],
   "cooldown_until": 1796000888.5554266
