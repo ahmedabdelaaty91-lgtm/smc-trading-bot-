@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 957.7655693113986,
-  "total_profit_usdt": -42.23443068860135,
+  "current_balance": 962.6106734537935,
+  "total_profit_usdt": -37.389326546206505,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -205,6 +205,13 @@
       "exit": 60513.9,
       "profit": 1.0872127947264707,
       "time": "2026-11-27 14:38"
+    },
+    {
+      "symbol": "QTUM/USDT",
+      "entry": 0.618,
+      "exit": 0.6577880000000002,
+      "profit": 4.845104142394842,
+      "time": "2026-11-30 20:39"
     }
   ],
   "losing_trades": [
@@ -747,20 +754,6 @@
       "highest_price": 1.0958,
       "time": "2026-11-29 14:08",
       "timestamp": 1795961286.4116893
-    },
-    {
-      "symbol": "QTUM/USDT",
-      "entry": 0.618,
-      "sl": 0.618,
-      "original_sl": 0.6037899999999999,
-      "tp1": 0.6407360000000001,
-      "tp2": 0.6577880000000002,
-      "amount": 47.89,
-      "tp1_hit": true,
-      "profit_locked": 1.7618560517799422,
-      "highest_price": 0.677,
-      "time": "2026-11-30 04:19",
-      "timestamp": 1796012380.7952886
     },
     {
       "symbol": "HYPE/USDT",
