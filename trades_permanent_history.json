@@ -754,6 +754,20 @@
       "highest_price": 218.29,
       "time": "2026-12-01 16:00",
       "timestamp": 1796140839.35502
+    },
+    {
+      "symbol": "COMP/USDT",
+      "entry": 18.45,
+      "sl": 18.0139,
+      "original_sl": 18.0139,
+      "tp1": 19.147759999999998,
+      "tp2": 19.67108,
+      "amount": 98.56,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 18.45,
+      "time": "2026-12-01 16:00",
+      "timestamp": 1796140847.2896447
     }
   ],
   "cooldown_until": 1796000888.5554266
