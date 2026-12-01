@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 962.6106734537935,
-  "total_profit_usdt": -37.389326546206505,
+  "current_balance": 966.5898969571025,
+  "total_profit_usdt": -33.410103042897546,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -212,6 +212,13 @@
       "exit": 0.6577880000000002,
       "profit": 4.845104142394842,
       "time": "2026-11-30 20:39"
+    },
+    {
+      "symbol": "DOGE/USDT",
+      "entry": 0.05742,
+      "exit": 0.0595531,
+      "profit": 3.9792235033089565,
+      "time": "2026-12-01 12:59"
     }
   ],
   "losing_trades": [
@@ -672,20 +679,6 @@
       "timestamp": 1795961257.2702181
     },
     {
-      "symbol": "DOGE/USDT",
-      "entry": 0.05742,
-      "sl": 0.0595531,
-      "original_sl": 0.055808159999999996,
-      "tp1": 0.059998944000000005,
-      "tp2": 0.061933152000000005,
-      "amount": 48.49,
-      "tp1_hit": true,
-      "profit_locked": 2.1778647607105595,
-      "highest_price": 0.06046,
-      "time": "2026-11-29 14:07",
-      "timestamp": 1795961259.7829616
-    },
-    {
       "symbol": "SHIB/USDT",
       "entry": 3.575e-06,
       "sl": 3.71e-06,
@@ -744,28 +737,28 @@
     {
       "symbol": "ZRO/USDT",
       "entry": 1.0958,
-      "sl": 1.058379,
+      "sl": 1.0958,
       "original_sl": 1.058379,
       "tp1": 1.1556736000000003,
       "tp2": 1.2005788000000006,
-      "amount": 96.98,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 1.0958,
+      "amount": 48.49,
+      "tp1_hit": true,
+      "profit_locked": 2.64945324329258,
+      "highest_price": 1.1627,
       "time": "2026-11-29 14:08",
       "timestamp": 1795961286.4116893
     },
     {
       "symbol": "HYPE/USDT",
       "entry": 66.731,
-      "sl": 64.49076000000001,
+      "sl": 66.731,
       "original_sl": 64.49076000000001,
       "tp1": 70.31538399999997,
       "tp2": 73.00367199999995,
-      "amount": 95.78,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 66.731,
+      "amount": 47.89,
+      "tp1_hit": true,
+      "profit_locked": 2.5723599190780697,
+      "highest_price": 70.418,
       "time": "2026-11-30 04:20",
       "timestamp": 1796012447.2881737
     },
