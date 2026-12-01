@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 980.3552370450295,
-  "total_profit_usdt": -19.644762954970517,
+  "current_balance": 985.6474424460821,
+  "total_profit_usdt": -14.352557553917961,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -247,6 +247,27 @@
       "exit": 69.400145,
       "profit": 4.487891741619318,
       "time": "2026-12-01 13:54"
+    },
+    {
+      "symbol": "SHIB/USDT",
+      "entry": 3.575e-06,
+      "exit": 3.71e-06,
+      "profit": 3.545664756363628,
+      "time": "2026-12-01 14:01"
+    },
+    {
+      "symbol": "JUP/USDT",
+      "entry": 0.2414,
+      "exit": 0.2437,
+      "profit": 0.924001657000827,
+      "time": "2026-12-01 14:01"
+    },
+    {
+      "symbol": "TAO/USDT",
+      "entry": 182.75,
+      "exit": 184.3,
+      "profit": 0.8225389876881046,
+      "time": "2026-12-01 14:01"
     }
   ],
   "losing_trades": [
@@ -692,48 +713,6 @@
     }
   ],
   "open_trades": [
-    {
-      "symbol": "SHIB/USDT",
-      "entry": 3.575e-06,
-      "sl": 3.71e-06,
-      "original_sl": 3.4959940000000003e-06,
-      "tp1": 3.7014095999999995e-06,
-      "tp2": 3.7962167999999993e-06,
-      "amount": 48.49,
-      "tp1_hit": true,
-      "profit_locked": 1.7145738472727194,
-      "highest_price": 3.77e-06,
-      "time": "2026-11-29 14:07",
-      "timestamp": 1795961262.7968907
-    },
-    {
-      "symbol": "JUP/USDT",
-      "entry": 0.2414,
-      "sl": 0.23482940000000002,
-      "original_sl": 0.23482940000000002,
-      "tp1": 0.25191295999999996,
-      "tp2": 0.25979768,
-      "amount": 96.98,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.2414,
-      "time": "2026-11-29 14:07",
-      "timestamp": 1795961277.5938118
-    },
-    {
-      "symbol": "TAO/USDT",
-      "entry": 182.75,
-      "sl": 178.61205999999999,
-      "original_sl": 178.61205999999999,
-      "tp1": 189.37070400000002,
-      "tp2": 194.33623200000005,
-      "amount": 96.98,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 182.75,
-      "time": "2026-11-29 14:08",
-      "timestamp": 1795961282.4821754
-    },
     {
       "symbol": "MINA/USDT",
       "entry": 0.0414,
