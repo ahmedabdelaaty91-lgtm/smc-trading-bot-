@@ -737,14 +737,14 @@
     {
       "symbol": "ZRO/USDT",
       "entry": 1.0958,
-      "sl": 1.1456535,
+      "sl": 1.1468355,
       "original_sl": 1.058379,
       "tp1": 1.1556736000000003,
       "tp2": 1.2005788000000006,
       "amount": 48.49,
       "tp1_hit": true,
       "profit_locked": 2.64945324329258,
-      "highest_price": 1.1631,
+      "highest_price": 1.1643,
       "time": "2026-11-29 14:08",
       "timestamp": 1795961286.4116893
     },
