@@ -796,6 +796,20 @@
       "highest_price": 0.00275,
       "time": "2026-12-01 16:23",
       "timestamp": 1796142200.3895984
+    },
+    {
+      "symbol": "ARB/USDT",
+      "entry": 0.1189,
+      "sl": 0.1156682,
+      "original_sl": 0.1156682,
+      "tp1": 0.12407088000000002,
+      "tp2": 0.12794904,
+      "amount": 98.56,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.1189,
+      "time": "2026-12-01 17:00",
+      "timestamp": 1796144435.3309982
     }
   ],
   "cooldown_until": 1796000888.5554266
