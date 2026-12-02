@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 985.4160897890772,
-  "total_profit_usdt": -14.583910210922795,
+  "current_balance": 982.7151873890772,
+  "total_profit_usdt": -17.284812610922785,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -718,6 +718,14 @@
       "loss": -0.2313526570048215,
       "time": "2026-12-02 13:44",
       "timestamp": 1796219062.873919
+    },
+    {
+      "symbol": "SKL/USDT",
+      "entry": 0.00275,
+      "exit": 0.0026746400000000003,
+      "loss": -2.700902399999985,
+      "time": "2026-12-02 14:19",
+      "timestamp": 1796221175.367775
     }
   ],
   "open_trades": [
@@ -778,20 +786,6 @@
       "timestamp": 1796140902.0005705
     },
     {
-      "symbol": "SKL/USDT",
-      "entry": 0.00275,
-      "sl": 0.0026746400000000003,
-      "original_sl": 0.0026746400000000003,
-      "tp1": 0.0028705759999999992,
-      "tp2": 0.0029610079999999985,
-      "amount": 98.56,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.00275,
-      "time": "2026-12-01 16:23",
-      "timestamp": 1796142200.3895984
-    },
-    {
       "symbol": "ARB/USDT",
       "entry": 0.1189,
       "sl": 0.1156682,
@@ -806,5 +800,5 @@
       "timestamp": 1796144435.3309982
     }
   ],
-  "cooldown_until": 1796000888.5554266
+  "cooldown_until": 1796228375.367775
 }
