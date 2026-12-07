@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 974.485521463965,
-  "total_profit_usdt": -25.51447853603497,
+  "current_balance": 972.2855490192437,
+  "total_profit_usdt": -27.714450980756254,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -766,6 +766,14 @@
       "loss": -1.0640755735492513,
       "time": "2026-12-03 17:47",
       "timestamp": 1796320026.0669022
+    },
+    {
+      "symbol": "TAO/USDT",
+      "entry": 160.55,
+      "exit": 156.92552,
+      "loss": -2.199972444721274,
+      "time": "2026-12-07 10:26",
+      "timestamp": 1796639168.5141535
     }
   ],
   "open_trades": [
@@ -810,20 +818,6 @@
       "highest_price": 1.097,
       "time": "2026-12-07 07:07",
       "timestamp": 1796627249.3967164
-    },
-    {
-      "symbol": "TAO/USDT",
-      "entry": 160.55,
-      "sl": 156.92552,
-      "original_sl": 156.92552,
-      "tp1": 166.34916800000002,
-      "tp2": 170.69854400000003,
-      "amount": 97.45,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 160.55,
-      "time": "2026-12-07 09:03",
-      "timestamp": 1796634211.7674115
     },
     {
       "symbol": "CRV/USDT",
