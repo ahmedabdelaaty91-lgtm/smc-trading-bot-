@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 972.2855490192437,
-  "total_profit_usdt": -27.714450980756254,
+  "current_balance": 968.9994111219332,
+  "total_profit_usdt": -31.000588878066765,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -774,23 +774,17 @@
       "loss": -2.199972444721274,
       "time": "2026-12-07 10:26",
       "timestamp": 1796639168.5141535
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "FLUX/USDT",
       "entry": 0.0409,
-      "sl": 0.0395208,
-      "original_sl": 0.0395208,
-      "tp1": 0.043106719999999994,
-      "tp2": 0.04476175999999999,
-      "amount": 97.45,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.0409,
-      "time": "2026-12-07 06:00",
-      "timestamp": 1796623259.5147436
-    },
+      "exit": 0.0395208,
+      "loss": -3.286137897310507,
+      "time": "2026-12-07 23:01",
+      "timestamp": 1796684475.903461
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "CHIP/USDT",
       "entry": 0.020135,
