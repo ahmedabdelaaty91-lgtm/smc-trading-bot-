@@ -768,6 +768,21 @@
       "timestamp": 1796320026.0669022
     }
   ],
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "FLUX/USDT",
+      "entry": 0.0409,
+      "sl": 0.0395208,
+      "original_sl": 0.0395208,
+      "tp1": 0.043106719999999994,
+      "tp2": 0.04476175999999999,
+      "amount": 97.45,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.0409,
+      "time": "2026-12-07 06:00",
+      "timestamp": 1796623259.5147436
+    }
+  ],
   "cooldown_until": 1796228375.367775
 }
