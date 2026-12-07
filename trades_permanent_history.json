@@ -832,6 +832,20 @@
       "highest_price": 0.1324,
       "time": "2026-12-07 10:04",
       "timestamp": 1796637887.1027946
+    },
+    {
+      "symbol": "NEAR/USDT",
+      "entry": 2.9019,
+      "sl": 2.825837,
+      "original_sl": 2.825837,
+      "tp1": 3.0236008,
+      "tp2": 3.1148764,
+      "amount": 97.23,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 2.9019,
+      "time": "2026-12-07 22:01",
+      "timestamp": 1796680867.215043
     }
   ],
   "cooldown_until": 1796228375.367775
