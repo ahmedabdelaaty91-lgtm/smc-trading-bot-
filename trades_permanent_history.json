@@ -817,14 +817,14 @@
     {
       "symbol": "NEAR/USDT",
       "entry": 2.9019,
-      "sl": 2.9850425,
+      "sl": 2.985338,
       "original_sl": 2.825837,
       "tp1": 3.0236008,
       "tp2": 3.1148764,
       "amount": 48.62,
       "tp1_hit": true,
       "profit_locked": 2.0388312457355555,
-      "highest_price": 3.0305,
+      "highest_price": 3.0308,
       "time": "2026-12-07 22:01",
       "timestamp": 1796680867.215043
     },
