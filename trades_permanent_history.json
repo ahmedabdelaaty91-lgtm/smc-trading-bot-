@@ -827,6 +827,20 @@
       "highest_price": 2.9019,
       "time": "2026-12-07 22:01",
       "timestamp": 1796680867.215043
+    },
+    {
+      "symbol": "BCH/USDT",
+      "entry": 190.0,
+      "sl": 185.65794,
+      "original_sl": 185.65794,
+      "tp1": 196.947296,
+      "tp2": 202.157768,
+      "amount": 96.89,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 190.0,
+      "time": "2026-12-08 09:00",
+      "timestamp": 1796720457.6347644
     }
   ],
   "cooldown_until": 1796695564.1336026
