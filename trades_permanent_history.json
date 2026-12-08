@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 965.645924037341,
-  "total_profit_usdt": -34.354075962658925,
+  "current_balance": 968.8988316330699,
+  "total_profit_usdt": -31.101168366930082,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -268,6 +268,13 @@
       "exit": 184.3,
       "profit": 0.8225389876881046,
       "time": "2026-12-01 14:01"
+    },
+    {
+      "symbol": "CHIP/USDT",
+      "entry": 0.020135,
+      "exit": 0.0207313,
+      "profit": 3.252907595728842,
+      "time": "2026-12-08 08:59"
     }
   ],
   "losing_trades": [
@@ -793,20 +800,6 @@
     }
   ],
   "open_trades": [
-    {
-      "symbol": "CHIP/USDT",
-      "entry": 0.020135,
-      "sl": 0.0207313,
-      "original_sl": 0.019667585999999997,
-      "tp1": 0.020882862400000004,
-      "tp2": 0.02144375920000001,
-      "amount": 48.73,
-      "tp1_hit": true,
-      "profit_locked": 1.8097638659051496,
-      "highest_price": 0.021047,
-      "time": "2026-12-07 06:03",
-      "timestamp": 1796623389.6589613
-    },
     {
       "symbol": "RENDER/USDT",
       "entry": 1.097,
