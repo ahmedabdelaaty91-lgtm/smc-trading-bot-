@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 972.335628198079,
-  "total_profit_usdt": -27.66437180192095,
+  "current_balance": 970.1214061275527,
+  "total_profit_usdt": -29.87859387244727,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -804,6 +804,14 @@
       "loss": -3.3534870845921527,
       "time": "2026-12-08 00:06",
       "timestamp": 1796688364.1336026
+    },
+    {
+      "symbol": "BCH/USDT",
+      "entry": 190.0,
+      "exit": 185.65794,
+      "loss": -2.2142220705263176,
+      "time": "2026-12-08 14:40",
+      "timestamp": 1796740844.5577073
     }
   ],
   "open_trades": [
@@ -820,20 +828,6 @@
       "highest_price": 1.097,
       "time": "2026-12-07 07:07",
       "timestamp": 1796627249.3967164
-    },
-    {
-      "symbol": "BCH/USDT",
-      "entry": 190.0,
-      "sl": 185.65794,
-      "original_sl": 185.65794,
-      "tp1": 196.947296,
-      "tp2": 202.157768,
-      "amount": 96.89,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 190.0,
-      "time": "2026-12-08 09:00",
-      "timestamp": 1796720457.6347644
     },
     {
       "symbol": "AMP/USDT",
