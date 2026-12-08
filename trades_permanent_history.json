@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 968.9994111219332,
-  "total_profit_usdt": -31.000588878066765,
+  "current_balance": 965.645924037341,
+  "total_profit_usdt": -34.354075962658925,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -782,6 +782,14 @@
       "loss": -3.286137897310507,
       "time": "2026-12-07 23:01",
       "timestamp": 1796684475.903461
+    },
+    {
+      "symbol": "CRV/USDT",
+      "entry": 0.1324,
+      "exit": 0.12784379999999998,
+      "loss": -3.3534870845921527,
+      "time": "2026-12-08 00:06",
+      "timestamp": 1796688364.1336026
     }
   ],
   "open_trades": [
@@ -814,20 +822,6 @@
       "timestamp": 1796627249.3967164
     },
     {
-      "symbol": "CRV/USDT",
-      "entry": 0.1324,
-      "sl": 0.12784379999999998,
-      "original_sl": 0.12784379999999998,
-      "tp1": 0.13968992,
-      "tp2": 0.14515736,
-      "amount": 97.45,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.1324,
-      "time": "2026-12-07 10:04",
-      "timestamp": 1796637887.1027946
-    },
-    {
       "symbol": "NEAR/USDT",
       "entry": 2.9019,
       "sl": 2.825837,
@@ -842,5 +836,5 @@
       "timestamp": 1796680867.215043
     }
   ],
-  "cooldown_until": 1796228375.367775
+  "cooldown_until": 1796695564.1336026
 }
