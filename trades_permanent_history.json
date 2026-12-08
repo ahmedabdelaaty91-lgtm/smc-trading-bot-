@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 968.8988316330699,
-  "total_profit_usdt": -31.101168366930082,
+  "current_balance": 972.335628198079,
+  "total_profit_usdt": -27.66437180192095,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -275,6 +275,13 @@
       "exit": 0.0207313,
       "profit": 3.252907595728842,
       "time": "2026-12-08 08:59"
+    },
+    {
+      "symbol": "NEAR/USDT",
+      "entry": 2.9019,
+      "exit": 2.985338,
+      "profit": 3.436796565009137,
+      "time": "2026-12-08 10:25"
     }
   ],
   "losing_trades": [
@@ -813,20 +820,6 @@
       "highest_price": 1.097,
       "time": "2026-12-07 07:07",
       "timestamp": 1796627249.3967164
-    },
-    {
-      "symbol": "NEAR/USDT",
-      "entry": 2.9019,
-      "sl": 2.985338,
-      "original_sl": 2.825837,
-      "tp1": 3.0236008,
-      "tp2": 3.1148764,
-      "amount": 48.62,
-      "tp1_hit": true,
-      "profit_locked": 2.0388312457355555,
-      "highest_price": 3.0308,
-      "time": "2026-12-07 22:01",
-      "timestamp": 1796680867.215043
     },
     {
       "symbol": "BCH/USDT",
