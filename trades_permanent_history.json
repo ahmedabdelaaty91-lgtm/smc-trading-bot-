@@ -991,6 +991,20 @@
       "highest_price": 151.88,
       "time": "2026-12-09 13:01",
       "timestamp": 1796821271.4995542
+    },
+    {
+      "symbol": "PUMP/USDT",
+      "entry": 0.002443,
+      "sl": 0.002373244,
+      "original_sl": 0.002373244,
+      "tp1": 0.0025546095999999996,
+      "tp2": 0.0026383167999999993,
+      "amount": 96.8,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.002443,
+      "time": "2026-12-09 13:01",
+      "timestamp": 1796821279.371066
     }
   ],
   "cooldown_until": 1796695564.1336026
