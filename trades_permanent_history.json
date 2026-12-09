@@ -977,6 +977,20 @@
       "highest_price": 0.2025,
       "time": "2026-12-09 13:01",
       "timestamp": 1796821268.6115737
+    },
+    {
+      "symbol": "TAO/USDT",
+      "entry": 151.88,
+      "sl": 148.1531,
+      "original_sl": 148.1531,
+      "tp1": 157.84304,
+      "tp2": 162.31531999999999,
+      "amount": 96.8,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 151.88,
+      "time": "2026-12-09 13:01",
+      "timestamp": 1796821271.4995542
     }
   ],
   "cooldown_until": 1796695564.1336026
