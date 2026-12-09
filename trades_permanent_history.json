@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 970.1214061275527,
-  "total_profit_usdt": -29.87859387244727,
+  "current_balance": 967.7987737665683,
+  "total_profit_usdt": -32.20122623343177,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -812,23 +812,17 @@
       "loss": -2.2142220705263176,
       "time": "2026-12-08 14:40",
       "timestamp": 1796740844.5577073
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "RENDER/USDT",
       "entry": 1.097,
-      "sl": 1.070854,
-      "original_sl": 1.070854,
-      "tp1": 1.1388336,
-      "tp2": 1.1702088,
-      "amount": 97.45,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 1.097,
-      "time": "2026-12-07 07:07",
-      "timestamp": 1796627249.3967164
-    },
+      "exit": 1.070854,
+      "loss": -2.3226323609845037,
+      "time": "2026-12-09 01:02",
+      "timestamp": 1796778132.3840268
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "AMP/USDT",
       "entry": 0.000473,
