@@ -928,6 +928,20 @@
       "highest_price": 0.028,
       "time": "2026-12-09 12:00",
       "timestamp": 1796817606.5384617
+    },
+    {
+      "symbol": "ZEC/USDT",
+      "entry": 785.723,
+      "sl": 762.1227,
+      "original_sl": 762.1227,
+      "tp1": 823.4834799999999,
+      "tp2": 851.8038399999998,
+      "amount": 96.49,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 785.723,
+      "time": "2026-12-09 13:00",
+      "timestamp": 1796821203.3072073
     }
   ],
   "cooldown_until": 1796695564.1336026
