@@ -918,14 +918,14 @@
     {
       "symbol": "IOTA/USDT",
       "entry": 0.0269,
-      "sl": 0.0262474,
+      "sl": 0.0269,
       "original_sl": 0.0262474,
       "tp1": 0.02794416,
       "tp2": 0.02872728,
-      "amount": 96.49,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.0269,
+      "amount": 48.24,
+      "tp1_hit": true,
+      "profit_locked": 1.8726951375464662,
+      "highest_price": 0.028,
       "time": "2026-12-09 12:00",
       "timestamp": 1796817606.5384617
     }
