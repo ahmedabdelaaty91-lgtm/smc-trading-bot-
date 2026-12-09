@@ -914,6 +914,20 @@
       "highest_price": 0.23064,
       "time": "2026-12-09 09:00",
       "timestamp": 1796806810.0902023
+    },
+    {
+      "symbol": "IOTA/USDT",
+      "entry": 0.0269,
+      "sl": 0.0262474,
+      "original_sl": 0.0262474,
+      "tp1": 0.02794416,
+      "tp2": 0.02872728,
+      "amount": 96.49,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.0269,
+      "time": "2026-12-09 12:00",
+      "timestamp": 1796817606.5384617
     }
   ],
   "cooldown_until": 1796695564.1336026
