@@ -850,6 +850,20 @@
       "highest_price": 0.0001011,
       "time": "2026-12-09 02:00",
       "timestamp": 1796781645.8495383
+    },
+    {
+      "symbol": "HYPE/USDT",
+      "entry": 60.524,
+      "sl": 58.89697,
+      "original_sl": 58.89697,
+      "tp1": 63.127247999999994,
+      "tp2": 65.079684,
+      "amount": 96.78,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 60.524,
+      "time": "2026-12-09 08:31",
+      "timestamp": 1796805100.694651
     }
   ],
   "cooldown_until": 1796695564.1336026
