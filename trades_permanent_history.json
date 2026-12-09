@@ -836,6 +836,20 @@
       "highest_price": 0.000473,
       "time": "2026-12-08 14:23",
       "timestamp": 1796739791.1389866
+    },
+    {
+      "symbol": "HMSTR/USDT",
+      "entry": 0.0001011,
+      "sl": 9.81034e-05,
+      "original_sl": 9.81034e-05,
+      "tp1": 0.00010589456,
+      "tp2": 0.00010949047999999999,
+      "amount": 96.78,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.0001011,
+      "time": "2026-12-09 02:00",
+      "timestamp": 1796781645.8495383
     }
   ],
   "cooldown_until": 1796695564.1336026
