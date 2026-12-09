@@ -855,14 +855,14 @@
     {
       "symbol": "HYPE/USDT",
       "entry": 60.524,
-      "sl": 62.29337,
+      "sl": 62.30913,
       "original_sl": 58.89697,
       "tp1": 63.127247999999994,
       "tp2": 65.079684,
       "amount": 48.39,
       "tp1_hit": true,
       "profit_locked": 2.0813424545634738,
-      "highest_price": 63.242,
+      "highest_price": 63.258,
       "time": "2026-12-09 08:31",
       "timestamp": 1796805100.694651
     },
