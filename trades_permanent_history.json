@@ -963,6 +963,20 @@
       "highest_price": 0.5992,
       "time": "2026-12-09 13:01",
       "timestamp": 1796821264.0863235
+    },
+    {
+      "symbol": "JUP/USDT",
+      "entry": 0.2025,
+      "sl": 0.1964064,
+      "original_sl": 0.1964064,
+      "tp1": 0.21224976,
+      "tp2": 0.21956208000000002,
+      "amount": 96.8,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.2025,
+      "time": "2026-12-09 13:01",
+      "timestamp": 1796821268.6115737
     }
   ],
   "cooldown_until": 1796695564.1336026
