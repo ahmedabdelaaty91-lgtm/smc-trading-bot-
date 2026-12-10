@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 965.5132697306383,
-  "total_profit_usdt": -34.486730269361686,
+  "current_balance": 962.6150563055509,
+  "total_profit_usdt": -37.384943694449134,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -866,6 +866,14 @@
       "loss": -2.375322096391889,
       "time": "2026-12-10 01:57",
       "timestamp": 1796867837.3208084
+    },
+    {
+      "symbol": "ZEC/USDT",
+      "entry": 785.723,
+      "exit": 762.1227,
+      "loss": -2.898213425087461,
+      "time": "2026-12-10 19:02",
+      "timestamp": 1796929360.0651069
     }
   ],
   "open_trades": [
@@ -924,20 +932,6 @@
       "highest_price": 0.23064,
       "time": "2026-12-09 09:00",
       "timestamp": 1796806810.0902023
-    },
-    {
-      "symbol": "ZEC/USDT",
-      "entry": 785.723,
-      "sl": 762.1227,
-      "original_sl": 762.1227,
-      "tp1": 823.4834799999999,
-      "tp2": 851.8038399999998,
-      "amount": 96.49,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 785.723,
-      "time": "2026-12-09 13:00",
-      "timestamp": 1796821203.3072073
     },
     {
       "symbol": "SUI/USDT",
