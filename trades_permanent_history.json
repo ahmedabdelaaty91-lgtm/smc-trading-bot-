@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 948.17728186975,
-  "total_profit_usdt": -51.82271813025005,
+  "current_balance": 945.4133110142444,
+  "total_profit_usdt": -54.58668898575556,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -922,23 +922,16 @@
       "loss": -2.188493909455766,
       "time": "2026-12-10 22:44",
       "timestamp": 1796942691.0815299
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "PUMP/USDT",
       "entry": 0.002443,
-      "sl": 0.002373244,
-      "original_sl": 0.002373244,
-      "tp1": 0.0025546095999999996,
-      "tp2": 0.0026383167999999993,
-      "amount": 96.8,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.002443,
-      "time": "2026-12-09 13:01",
-      "timestamp": 1796821279.371066
+      "exit": 0.002373244,
+      "loss": -2.7639708555055185,
+      "time": "2026-12-10 23:00",
+      "timestamp": 1796943648.261997
     }
   ],
-  "cooldown_until": 1796949891.0815299
+  "open_trades": [],
+  "cooldown_until": 1796950848.261997
 }
