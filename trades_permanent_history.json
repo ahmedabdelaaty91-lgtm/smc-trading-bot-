@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 972.8516276221543,
-  "total_profit_usdt": -27.148372377845675,
+  "current_balance": 965.5132697306383,
+  "total_profit_usdt": -34.486730269361686,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -842,23 +842,33 @@
       "loss": -2.868555370919879,
       "time": "2026-12-09 09:18",
       "timestamp": 1796807907.954872
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "AMP/USDT",
       "entry": 0.000473,
-      "sl": 0.000460078,
-      "original_sl": 0.000460078,
-      "tp1": 0.0004936752,
-      "tp2": 0.0005091816,
-      "amount": 97.23,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.000473,
-      "time": "2026-12-08 14:23",
-      "timestamp": 1796739791.1389866
+      "exit": 0.000460078,
+      "loss": -2.65624959830867,
+      "time": "2026-12-10 01:57",
+      "timestamp": 1796867834.708457
     },
+    {
+      "symbol": "BCH/USDT",
+      "entry": 191.55,
+      "exit": 186.98528000000002,
+      "loss": -2.30678619681545,
+      "time": "2026-12-10 01:57",
+      "timestamp": 1796867836.055778
+    },
+    {
+      "symbol": "TAO/USDT",
+      "entry": 151.88,
+      "exit": 148.1531,
+      "loss": -2.375322096391889,
+      "time": "2026-12-10 01:57",
+      "timestamp": 1796867837.3208084
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "INJ/USDT",
       "entry": 5.146,
@@ -930,20 +940,6 @@
       "timestamp": 1796821203.3072073
     },
     {
-      "symbol": "BCH/USDT",
-      "entry": 191.55,
-      "sl": 186.98528000000002,
-      "original_sl": 186.98528000000002,
-      "tp1": 198.853552,
-      "tp2": 204.33121599999998,
-      "amount": 96.8,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 191.55,
-      "time": "2026-12-09 13:01",
-      "timestamp": 1796821260.4028635
-    },
-    {
       "symbol": "SUI/USDT",
       "entry": 0.5992,
       "sl": 0.5856264,
@@ -972,20 +968,6 @@
       "timestamp": 1796821268.6115737
     },
     {
-      "symbol": "TAO/USDT",
-      "entry": 151.88,
-      "sl": 148.1531,
-      "original_sl": 148.1531,
-      "tp1": 157.84304,
-      "tp2": 162.31531999999999,
-      "amount": 96.8,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 151.88,
-      "time": "2026-12-09 13:01",
-      "timestamp": 1796821271.4995542
-    },
-    {
       "symbol": "PUMP/USDT",
       "entry": 0.002443,
       "sl": 0.002373244,
@@ -1000,5 +982,5 @@
       "timestamp": 1796821279.371066
     }
   ],
-  "cooldown_until": 1796695564.1336026
+  "cooldown_until": 1796875037.3208084
 }
