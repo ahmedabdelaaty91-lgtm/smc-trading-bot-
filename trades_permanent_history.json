@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 960.4222584417324,
-  "total_profit_usdt": -39.57774155826755,
+  "current_balance": 957.7662970057283,
+  "total_profit_usdt": -42.23370299427171,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -882,6 +882,14 @@
       "loss": -2.1927978638184187,
       "time": "2026-12-10 19:39",
       "timestamp": 1796931576.5599053
+    },
+    {
+      "symbol": "ONDO/USDT",
+      "entry": 0.23064,
+      "exit": 0.22431047999999998,
+      "loss": -2.6559614360041763,
+      "time": "2026-12-10 20:35",
+      "timestamp": 1796934936.8956187
     }
   ],
   "open_trades": [
@@ -928,20 +936,6 @@
       "timestamp": 1796805342.2867515
     },
     {
-      "symbol": "ONDO/USDT",
-      "entry": 0.23064,
-      "sl": 0.22431047999999998,
-      "original_sl": 0.22431047999999998,
-      "tp1": 0.24076723200000005,
-      "tp2": 0.2483626560000001,
-      "amount": 96.78,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.23064,
-      "time": "2026-12-09 09:00",
-      "timestamp": 1796806810.0902023
-    },
-    {
       "symbol": "JUP/USDT",
       "entry": 0.2025,
       "sl": 0.1964064,
@@ -970,5 +964,5 @@
       "timestamp": 1796821279.371066
     }
   ],
-  "cooldown_until": 1796938776.5599053
+  "cooldown_until": 1796942136.8956187
 }
