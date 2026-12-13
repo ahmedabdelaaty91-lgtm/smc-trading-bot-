@@ -932,6 +932,21 @@
       "timestamp": 1796943648.261997
     }
   ],
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "AERO/USDT",
+      "entry": 0.3453,
+      "sl": 0.33682500000000004,
+      "original_sl": 0.33682500000000004,
+      "tp1": 0.3588599999999999,
+      "tp2": 0.36902999999999986,
+      "amount": 94.54,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.3453,
+      "time": "2026-12-13 01:02",
+      "timestamp": 1797123762.262987
+    }
+  ],
   "cooldown_until": 1796950848.261997
 }
