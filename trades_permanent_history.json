@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 945.4133110142444,
-  "total_profit_usdt": -54.58668898575556,
+  "current_balance": 942.6235052483158,
+  "total_profit_usdt": -57.37649475168419,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -930,6 +930,14 @@
       "loss": -2.7639708555055185,
       "time": "2026-12-10 23:00",
       "timestamp": 1796943648.261997
+    },
+    {
+      "symbol": "ZRO/USDT",
+      "entry": 0.6639,
+      "exit": 0.6443087999999999,
+      "loss": -2.789805765928624,
+      "time": "2026-12-13 13:19",
+      "timestamp": 1797167949.8795745
     }
   ],
   "open_trades": [
@@ -946,20 +954,6 @@
       "highest_price": 0.3453,
       "time": "2026-12-13 01:02",
       "timestamp": 1797123762.262987
-    },
-    {
-      "symbol": "ZRO/USDT",
-      "entry": 0.6639,
-      "sl": 0.6443087999999999,
-      "original_sl": 0.6443087999999999,
-      "tp1": 0.6952459200000003,
-      "tp2": 0.7187553600000004,
-      "amount": 94.54,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.6639,
-      "time": "2026-12-13 01:10",
-      "timestamp": 1797124205.9523234
     },
     {
       "symbol": "GRT/USDT",
