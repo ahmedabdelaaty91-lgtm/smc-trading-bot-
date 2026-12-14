@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 938.2033094110551,
-  "total_profit_usdt": -61.79669058894493,
+  "current_balance": 938.9398566614381,
+  "total_profit_usdt": -61.060143338561915,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -296,6 +296,13 @@
       "exit": 63.960975,
       "profit": 4.8292642748331165,
       "time": "2026-12-09 13:54"
+    },
+    {
+      "symbol": "HYPE/USDT",
+      "entry": 61.354,
+      "exit": 61.832,
+      "profit": 0.7365472503830256,
+      "time": "2026-12-14 21:28"
     }
   ],
   "losing_trades": [
@@ -956,21 +963,6 @@
       "timestamp": 1797279157.8820791
     }
   ],
-  "open_trades": [
-    {
-      "symbol": "HYPE/USDT",
-      "entry": 61.354,
-      "sl": 59.985788,
-      "original_sl": 59.985788,
-      "tp1": 63.5431392,
-      "tp2": 65.1849936,
-      "amount": 94.54,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 61.354,
-      "time": "2026-12-13 05:27",
-      "timestamp": 1797139670.0059917
-    }
-  ],
+  "open_trades": [],
   "cooldown_until": 1797286357.8820791
 }
