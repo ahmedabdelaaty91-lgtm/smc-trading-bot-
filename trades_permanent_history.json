@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 942.6235052483158,
-  "total_profit_usdt": -57.37649475168419,
+  "current_balance": 938.2033094110551,
+  "total_profit_usdt": -61.79669058894493,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -938,37 +938,25 @@
       "loss": -2.789805765928624,
       "time": "2026-12-13 13:19",
       "timestamp": 1797167949.8795745
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "AERO/USDT",
       "entry": 0.3453,
-      "sl": 0.33682500000000004,
-      "original_sl": 0.33682500000000004,
-      "tp1": 0.3588599999999999,
-      "tp2": 0.36902999999999986,
-      "amount": 94.54,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.3453,
-      "time": "2026-12-13 01:02",
-      "timestamp": 1797123762.262987
+      "exit": 0.33682500000000004,
+      "loss": -2.320377932232829,
+      "time": "2026-12-14 20:12",
+      "timestamp": 1797279157.1941433
     },
     {
       "symbol": "GRT/USDT",
       "entry": 0.01432,
-      "sl": 0.014001940000000001,
-      "original_sl": 0.014001940000000001,
-      "tp1": 0.014828895999999998,
-      "tp2": 0.015210567999999995,
-      "amount": 94.54,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.01432,
-      "time": "2026-12-13 01:43",
-      "timestamp": 1797126221.3966584
-    },
+      "exit": 0.014001940000000001,
+      "loss": -2.0998179050279235,
+      "time": "2026-12-14 20:12",
+      "timestamp": 1797279157.8820791
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "HYPE/USDT",
       "entry": 61.354,
@@ -984,5 +972,5 @@
       "timestamp": 1797139670.0059917
     }
   ],
-  "cooldown_until": 1796950848.261997
+  "cooldown_until": 1797286357.8820791
 }
