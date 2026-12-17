@@ -1003,14 +1003,14 @@
     {
       "symbol": "ALGO/USDT",
       "entry": 0.0999,
-      "sl": 0.1023415,
+      "sl": 0.10244,
       "original_sl": 0.0976044,
       "tp1": 0.10357296000000002,
       "tp2": 0.10632768000000002,
       "amount": 46.95,
       "tp1_hit": true,
       "profit_locked": 1.7259970690690771,
-      "highest_price": 0.1039,
+      "highest_price": 0.104,
       "time": "2026-12-17 13:23",
       "timestamp": 1797513789.377253
     },
