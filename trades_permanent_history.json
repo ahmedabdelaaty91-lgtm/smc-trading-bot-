@@ -1013,6 +1013,20 @@
       "highest_price": 0.0999,
       "time": "2026-12-17 13:23",
       "timestamp": 1797513789.377253
+    },
+    {
+      "symbol": "IOTX/USDT",
+      "entry": 0.003214,
+      "sl": 0.003105776,
+      "original_sl": 0.003105776,
+      "tp1": 0.003387158399999999,
+      "tp2": 0.003517027199999999,
+      "amount": 93.65,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.003214,
+      "time": "2026-12-17 15:04",
+      "timestamp": 1797519843.4761114
     }
   ],
   "cooldown_until": 1797286357.8820791
