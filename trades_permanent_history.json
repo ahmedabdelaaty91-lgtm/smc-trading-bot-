@@ -963,6 +963,21 @@
       "timestamp": 1797279157.8820791
     }
   ],
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "SNX/USDT",
+      "entry": 0.1116,
+      "sl": 0.107784,
+      "original_sl": 0.107784,
+      "tp1": 0.11770560000000001,
+      "tp2": 0.1222848,
+      "amount": 93.89,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.1116,
+      "time": "2026-12-17 03:53",
+      "timestamp": 1797479584.7915566
+    }
+  ],
   "cooldown_until": 1797286357.8820791
 }
