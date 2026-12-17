@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 936.4694128360643,
-  "total_profit_usdt": -63.53058716393576,
+  "current_balance": 940.2223903856138,
+  "total_profit_usdt": -59.77760961438619,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -303,6 +303,13 @@
       "exit": 61.832,
       "profit": 0.7365472503830256,
       "time": "2026-12-14 21:28"
+    },
+    {
+      "symbol": "ALGO/USDT",
+      "entry": 0.0999,
+      "exit": 0.104213,
+      "profit": 3.7529775495495565,
+      "time": "2026-12-17 19:22"
     }
   ],
   "losing_trades": [
@@ -999,20 +1006,6 @@
       "highest_price": 0.00238,
       "time": "2026-12-17 04:50",
       "timestamp": 1797483020.6406908
-    },
-    {
-      "symbol": "ALGO/USDT",
-      "entry": 0.0999,
-      "sl": 0.104213,
-      "original_sl": 0.0976044,
-      "tp1": 0.10357296000000002,
-      "tp2": 0.10632768000000002,
-      "amount": 46.95,
-      "tp1_hit": true,
-      "profit_locked": 1.7259970690690771,
-      "highest_price": 0.1058,
-      "time": "2026-12-17 13:23",
-      "timestamp": 1797513789.377253
     },
     {
       "symbol": "IOTX/USDT",
