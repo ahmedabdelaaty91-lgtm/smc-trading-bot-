@@ -1041,6 +1041,20 @@
       "highest_price": 0.002611,
       "time": "2026-12-17 18:00",
       "timestamp": 1797530410.646139
+    },
+    {
+      "symbol": "PORTAL/USDT",
+      "entry": 0.01533,
+      "sl": 0.01488018,
+      "original_sl": 0.01488018,
+      "tp1": 0.016049712,
+      "tp2": 0.016589496,
+      "amount": 93.65,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.01533,
+      "time": "2026-12-17 18:17",
+      "timestamp": 1797531441.7442665
     }
   ],
   "cooldown_until": 1797286357.8820791
