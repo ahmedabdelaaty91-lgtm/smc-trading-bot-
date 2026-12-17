@@ -1005,6 +1005,20 @@
       "highest_price": 41.46,
       "time": "2026-12-17 13:05",
       "timestamp": 1797512708.6732583
+    },
+    {
+      "symbol": "ALGO/USDT",
+      "entry": 0.0999,
+      "sl": 0.0976044,
+      "original_sl": 0.0976044,
+      "tp1": 0.10357296000000002,
+      "tp2": 0.10632768000000002,
+      "amount": 93.89,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.0999,
+      "time": "2026-12-17 13:23",
+      "timestamp": 1797513789.377253
     }
   ],
   "cooldown_until": 1797286357.8820791
