@@ -991,6 +991,20 @@
       "highest_price": 0.00227,
       "time": "2026-12-17 04:50",
       "timestamp": 1797483020.6406908
+    },
+    {
+      "symbol": "LTC/USDT",
+      "entry": 41.46,
+      "sl": 40.3691,
+      "original_sl": 40.3691,
+      "tp1": 43.205439999999996,
+      "tp2": 44.51452,
+      "amount": 93.89,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 41.46,
+      "time": "2026-12-17 13:05",
+      "timestamp": 1797512708.6732583
     }
   ],
   "cooldown_until": 1797286357.8820791
