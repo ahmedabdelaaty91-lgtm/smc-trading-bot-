@@ -977,6 +977,20 @@
       "highest_price": 0.1116,
       "time": "2026-12-17 03:53",
       "timestamp": 1797479584.7915566
+    },
+    {
+      "symbol": "SKL/USDT",
+      "entry": 0.00227,
+      "sl": 0.00221556,
+      "original_sl": 0.00221556,
+      "tp1": 0.0023571039999999996,
+      "tp2": 0.002422431999999999,
+      "amount": 93.89,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.00227,
+      "time": "2026-12-17 04:50",
+      "timestamp": 1797483020.6406908
     }
   ],
   "cooldown_until": 1797286357.8820791
