@@ -1141,6 +1141,20 @@
       "highest_price": 0.363,
       "time": "2026-12-18 17:05",
       "timestamp": 1797613537.036237
+    },
+    {
+      "symbol": "SUPER/USDT",
+      "entry": 0.0933,
+      "sl": 0.090818,
+      "original_sl": 0.090818,
+      "tp1": 0.09727119999999999,
+      "tp2": 0.1002496,
+      "amount": 94.71,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.0933,
+      "time": "2026-12-18 21:54",
+      "timestamp": 1797630899.315749
     }
   ],
   "cooldown_until": 1797286357.8820791
