@@ -1028,6 +1028,20 @@
       "highest_price": 0.01533,
       "time": "2026-12-17 18:17",
       "timestamp": 1797531441.7442665
+    },
+    {
+      "symbol": "BB/USDT",
+      "entry": 0.003891,
+      "sl": 0.00377743,
+      "original_sl": 0.00377743,
+      "tp1": 0.004072712,
+      "tp2": 0.004208996,
+      "amount": 94.54,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.003891,
+      "time": "2026-12-18 01:49",
+      "timestamp": 1797558561.7441292
     }
   ],
   "cooldown_until": 1797286357.8820791
