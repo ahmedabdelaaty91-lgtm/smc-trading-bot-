@@ -1050,6 +1050,20 @@
       "highest_price": 4.0754,
       "time": "2026-12-18 15:20",
       "timestamp": 1797607258.8550055
+    },
+    {
+      "symbol": "SUI/USDT",
+      "entry": 0.5712,
+      "sl": 0.5552872,
+      "original_sl": 0.5552872,
+      "tp1": 0.5966604800000002,
+      "tp2": 0.6157558400000002,
+      "amount": 94.26,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.5712,
+      "time": "2026-12-18 15:21",
+      "timestamp": 1797607263.2247088
     }
   ],
   "cooldown_until": 1797286357.8820791
