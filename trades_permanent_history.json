@@ -1026,14 +1026,14 @@
     {
       "symbol": "BB/USDT",
       "entry": 0.003891,
-      "sl": 0.00404934,
+      "sl": 0.00408282,
       "original_sl": 0.00377743,
       "tp1": 0.004072712,
       "tp2": 0.004208996,
       "amount": 47.27,
       "tp1_hit": true,
       "profit_locked": 2.2075369416602433,
-      "highest_price": 0.004111,
+      "highest_price": 0.004145,
       "time": "2026-12-18 01:49",
       "timestamp": 1797558561.7441292
     },
