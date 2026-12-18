@@ -1134,6 +1134,20 @@
       "highest_price": 0.004003,
       "time": "2026-12-18 17:05",
       "timestamp": 1797613531.9404113
+    },
+    {
+      "symbol": "AERO/USDT",
+      "entry": 0.363,
+      "sl": 0.353292,
+      "original_sl": 0.353292,
+      "tp1": 0.3785328,
+      "tp2": 0.3901824,
+      "amount": 94.26,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.363,
+      "time": "2026-12-18 17:05",
+      "timestamp": 1797613537.036237
     }
   ],
   "cooldown_until": 1797286357.8820791
