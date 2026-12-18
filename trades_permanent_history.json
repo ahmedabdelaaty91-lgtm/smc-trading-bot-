@@ -1120,6 +1120,20 @@
       "highest_price": 163.41,
       "time": "2026-12-18 17:05",
       "timestamp": 1797613521.1832857
+    },
+    {
+      "symbol": "VET/USDT",
+      "entry": 0.004003,
+      "sl": 0.003910164,
+      "original_sl": 0.003910164,
+      "tp1": 0.0041515376,
+      "tp2": 0.004262940799999999,
+      "amount": 94.26,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.004003,
+      "time": "2026-12-18 17:05",
+      "timestamp": 1797613531.9404113
     }
   ],
   "cooldown_until": 1797286357.8820791
