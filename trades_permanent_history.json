@@ -1092,6 +1092,20 @@
       "highest_price": 0.0163,
       "time": "2026-12-18 16:11",
       "timestamp": 1797610283.155412
+    },
+    {
+      "symbol": "INJ/USDT",
+      "entry": 4.89,
+      "sl": 4.75048,
+      "original_sl": 4.75048,
+      "tp1": 5.113232,
+      "tp2": 5.280656,
+      "amount": 94.26,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 4.89,
+      "time": "2026-12-18 17:05",
+      "timestamp": 1797613515.935866
     }
   ],
   "cooldown_until": 1797286357.8820791
