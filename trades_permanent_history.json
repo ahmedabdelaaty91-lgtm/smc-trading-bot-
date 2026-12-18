@@ -1078,6 +1078,20 @@
       "highest_price": 0.1961,
       "time": "2026-12-18 15:48",
       "timestamp": 1797608935.2412562
+    },
+    {
+      "symbol": "OGN/USDT",
+      "entry": 0.0163,
+      "sl": 0.01584824,
+      "original_sl": 0.01584824,
+      "tp1": 0.017022815999999996,
+      "tp2": 0.017564927999999997,
+      "amount": 94.26,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.0163,
+      "time": "2026-12-18 16:11",
+      "timestamp": 1797610283.155412
     }
   ],
   "cooldown_until": 1797286357.8820791
