@@ -1141,6 +1141,20 @@
       "highest_price": 0.8996,
       "time": "2026-12-19 04:52",
       "timestamp": 1797655955.0272596
+    },
+    {
+      "symbol": "FET/USDT",
+      "entry": 0.0908,
+      "sl": 0.0884228,
+      "original_sl": 0.0884228,
+      "tp1": 0.09460352000000002,
+      "tp2": 0.09745616000000003,
+      "amount": 96.6,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.0908,
+      "time": "2026-12-19 06:12",
+      "timestamp": 1797660747.122284
     }
   ],
   "cooldown_until": 1797286357.8820791
