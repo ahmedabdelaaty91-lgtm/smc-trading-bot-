@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 982.7027590188699,
-  "total_profit_usdt": -17.29724098113016,
+  "current_balance": 986.8197916369219,
+  "total_profit_usdt": -13.180208363078151,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -380,6 +380,13 @@
       "exit": 0.0170208,
       "profit": 4.1740872441717745,
       "time": "2026-12-19 10:43"
+    },
+    {
+      "symbol": "JUP/USDT",
+      "entry": 0.1961,
+      "exit": 0.203501,
+      "profit": 4.117032618052001,
+      "time": "2026-12-19 12:41"
     }
   ],
   "losing_trades": [
@@ -1065,20 +1072,6 @@
     }
   ],
   "open_trades": [
-    {
-      "symbol": "JUP/USDT",
-      "entry": 0.1961,
-      "sl": 0.203501,
-      "original_sl": 0.19001920000000003,
-      "tp1": 0.20582927999999995,
-      "tp2": 0.2131262399999999,
-      "amount": 47.13,
-      "tp1_hit": true,
-      "profit_locked": 2.338301715451289,
-      "highest_price": 0.2066,
-      "time": "2026-12-18 15:48",
-      "timestamp": 1797608935.2412562
-    },
     {
       "symbol": "INJ/USDT",
       "entry": 4.89,
