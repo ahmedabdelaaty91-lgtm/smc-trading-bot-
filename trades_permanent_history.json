@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 961.612811828029,
-  "total_profit_usdt": -38.38718817197102,
+  "current_balance": 965.9790622660455,
+  "total_profit_usdt": -34.0209377339545,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -352,6 +352,13 @@
       "exit": 0.00416261,
       "profit": 3.628028075943045,
       "time": "2026-12-19 03:53"
+    },
+    {
+      "symbol": "AERO/USDT",
+      "entry": 0.363,
+      "exit": 0.3810965,
+      "profit": 4.366250438016533,
+      "time": "2026-12-19 05:05"
     }
   ],
   "losing_trades": [
@@ -1096,30 +1103,16 @@
     {
       "symbol": "TAO/USDT",
       "entry": 163.41,
-      "sl": 169.7352,
+      "sl": 170.04055,
       "original_sl": 158.07322,
       "tp1": 171.948848,
       "tp2": 178.35298400000002,
       "amount": 47.13,
       "tp1_hit": true,
       "profit_locked": 2.4627373247659268,
-      "highest_price": 172.32,
+      "highest_price": 172.63,
       "time": "2026-12-18 17:05",
       "timestamp": 1797613521.1832857
-    },
-    {
-      "symbol": "AERO/USDT",
-      "entry": 0.363,
-      "sl": 0.3810965,
-      "original_sl": 0.353292,
-      "tp1": 0.3785328,
-      "tp2": 0.3901824,
-      "amount": 47.13,
-      "tp1_hit": true,
-      "profit_locked": 2.0166965950413243,
-      "highest_price": 0.3869,
-      "time": "2026-12-18 17:05",
-      "timestamp": 1797613537.036237
     },
     {
       "symbol": "SUPER/USDT",
