@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 957.984783752086,
-  "total_profit_usdt": -42.015216247914054,
+  "current_balance": 961.612811828029,
+  "total_profit_usdt": -38.38718817197102,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -345,6 +345,13 @@
       "exit": 0.11623,
       "profit": 4.516181827956988,
       "time": "2026-12-19 02:22"
+    },
+    {
+      "symbol": "VET/USDT",
+      "entry": 0.004003,
+      "exit": 0.00416261,
+      "profit": 3.628028075943045,
+      "time": "2026-12-19 03:53"
     }
   ],
   "losing_trades": [
@@ -1099,20 +1106,6 @@
       "highest_price": 163.41,
       "time": "2026-12-18 17:05",
       "timestamp": 1797613521.1832857
-    },
-    {
-      "symbol": "VET/USDT",
-      "entry": 0.004003,
-      "sl": 0.00416261,
-      "original_sl": 0.003910164,
-      "tp1": 0.0041515376,
-      "tp2": 0.004262940799999999,
-      "amount": 47.13,
-      "tp1_hit": true,
-      "profit_locked": 1.7488326475143647,
-      "highest_price": 0.004226,
-      "time": "2026-12-18 17:05",
-      "timestamp": 1797613531.9404113
     },
     {
       "symbol": "AERO/USDT",
