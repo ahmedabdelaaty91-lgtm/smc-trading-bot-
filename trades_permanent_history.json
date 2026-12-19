@@ -1090,14 +1090,14 @@
     {
       "symbol": "INJ/USDT",
       "entry": 4.89,
-      "sl": 5.093435,
+      "sl": 5.097375,
       "original_sl": 4.75048,
       "tp1": 5.113232,
       "tp2": 5.280656,
       "amount": 47.13,
       "tp1_hit": true,
       "profit_locked": 2.151518233128838,
-      "highest_price": 5.171,
+      "highest_price": 5.175,
       "time": "2026-12-18 17:05",
       "timestamp": 1797613515.935866
     },
