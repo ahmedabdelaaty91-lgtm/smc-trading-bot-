@@ -1134,6 +1134,20 @@
       "highest_price": 0.0933,
       "time": "2026-12-18 21:54",
       "timestamp": 1797630899.315749
+    },
+    {
+      "symbol": "GAS/USDT",
+      "entry": 0.8996,
+      "sl": 0.8791382,
+      "original_sl": 0.8791382,
+      "tp1": 0.9323388799999999,
+      "tp2": 0.9568930399999999,
+      "amount": 96.16,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.8996,
+      "time": "2026-12-19 04:52",
+      "timestamp": 1797655955.0272596
     }
   ],
   "cooldown_until": 1797286357.8820791
