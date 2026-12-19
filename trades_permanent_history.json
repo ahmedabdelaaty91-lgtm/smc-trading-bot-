@@ -1047,14 +1047,14 @@
     {
       "symbol": "SUI/USDT",
       "entry": 0.5712,
-      "sl": 0.6058735,
+      "sl": 0.605972,
       "original_sl": 0.5552872,
       "tp1": 0.5966604800000002,
       "tp2": 0.6157558400000002,
       "amount": 47.13,
       "tp1_hit": true,
       "profit_locked": 2.1007570420168165,
-      "highest_price": 0.6151,
+      "highest_price": 0.6152,
       "time": "2026-12-18 15:21",
       "timestamp": 1797607263.2247088
     },
