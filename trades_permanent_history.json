@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 986.8197916369219,
-  "total_profit_usdt": -13.180208363078151,
+  "current_balance": 991.1244899327418,
+  "total_profit_usdt": -8.875510067258205,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -387,6 +387,13 @@
       "exit": 0.203501,
       "profit": 4.117032618052001,
       "time": "2026-12-19 12:41"
+    },
+    {
+      "symbol": "SUPER/USDT",
+      "entry": 0.0933,
+      "exit": 0.0978105,
+      "profit": 4.304698295819934,
+      "time": "2026-12-19 16:42"
     }
   ],
   "losing_trades": [
@@ -1085,20 +1092,6 @@
       "highest_price": 4.89,
       "time": "2026-12-18 17:05",
       "timestamp": 1797613515.935866
-    },
-    {
-      "symbol": "SUPER/USDT",
-      "entry": 0.0933,
-      "sl": 0.0978105,
-      "original_sl": 0.090818,
-      "tp1": 0.09727119999999999,
-      "tp2": 0.1002496,
-      "amount": 47.35,
-      "tp1_hit": true,
-      "profit_locked": 2.0156074598070712,
-      "highest_price": 0.0993,
-      "time": "2026-12-18 21:54",
-      "timestamp": 1797630899.315749
     },
     {
       "symbol": "GAS/USDT",
