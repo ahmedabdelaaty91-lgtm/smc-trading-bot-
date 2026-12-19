@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 978.5286717746981,
-  "total_profit_usdt": -21.47132822530193,
+  "current_balance": 982.7027590188699,
+  "total_profit_usdt": -17.29724098113016,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -373,6 +373,13 @@
       "exit": 178.35298400000002,
       "profit": 6.772527643106305,
       "time": "2026-12-19 09:44"
+    },
+    {
+      "symbol": "OGN/USDT",
+      "entry": 0.0163,
+      "exit": 0.0170208,
+      "profit": 4.1740872441717745,
+      "time": "2026-12-19 10:43"
     }
   ],
   "losing_trades": [
@@ -1071,20 +1078,6 @@
       "highest_price": 0.2066,
       "time": "2026-12-18 15:48",
       "timestamp": 1797608935.2412562
-    },
-    {
-      "symbol": "OGN/USDT",
-      "entry": 0.0163,
-      "sl": 0.0170208,
-      "original_sl": 0.01584824,
-      "tp1": 0.017022815999999996,
-      "tp2": 0.017564927999999997,
-      "amount": 47.13,
-      "tp1_hit": true,
-      "profit_locked": 2.089958164417171,
-      "highest_price": 0.01728,
-      "time": "2026-12-18 16:11",
-      "timestamp": 1797610283.155412
     },
     {
       "symbol": "INJ/USDT",
