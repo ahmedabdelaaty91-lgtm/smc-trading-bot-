@@ -1096,14 +1096,14 @@
     {
       "symbol": "TAO/USDT",
       "entry": 163.41,
-      "sl": 175.0936,
+      "sl": 175.1133,
       "original_sl": 158.07322,
       "tp1": 171.948848,
       "tp2": 178.35298400000002,
       "amount": 47.13,
       "tp1_hit": true,
       "profit_locked": 2.4627373247659268,
-      "highest_price": 177.76,
+      "highest_price": 177.78,
       "time": "2026-12-18 17:05",
       "timestamp": 1797613521.1832857
     },
