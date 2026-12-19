@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 953.468601924129,
-  "total_profit_usdt": -46.53139807587104,
+  "current_balance": 957.984783752086,
+  "total_profit_usdt": -42.015216247914054,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -338,6 +338,13 @@
       "exit": 4.423210960000001,
       "profit": 6.3206989670707365,
       "time": "2026-12-18 22:44"
+    },
+    {
+      "symbol": "SNX/USDT",
+      "entry": 0.1116,
+      "exit": 0.11623,
+      "profit": 4.516181827956988,
+      "time": "2026-12-19 02:22"
     }
   ],
   "losing_trades": [
@@ -1023,20 +1030,6 @@
     }
   ],
   "open_trades": [
-    {
-      "symbol": "SNX/USDT",
-      "entry": 0.1116,
-      "sl": 0.11623,
-      "original_sl": 0.107784,
-      "tp1": 0.11770560000000001,
-      "tp2": 0.1222848,
-      "amount": 46.95,
-      "tp1_hit": true,
-      "profit_locked": 2.568345806451614,
-      "highest_price": 0.118,
-      "time": "2026-12-17 03:53",
-      "timestamp": 1797479584.7915566
-    },
     {
       "symbol": "SUI/USDT",
       "entry": 0.5712,
