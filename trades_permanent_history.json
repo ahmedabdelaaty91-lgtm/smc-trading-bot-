@@ -1124,14 +1124,14 @@
     {
       "symbol": "AERO/USDT",
       "entry": 0.363,
-      "sl": 0.3738075,
+      "sl": 0.3743,
       "original_sl": 0.353292,
       "tp1": 0.3785328,
       "tp2": 0.3901824,
       "amount": 47.13,
       "tp1_hit": true,
       "profit_locked": 2.0166965950413243,
-      "highest_price": 0.3795,
+      "highest_price": 0.38,
       "time": "2026-12-18 17:05",
       "timestamp": 1797613537.036237
     },
