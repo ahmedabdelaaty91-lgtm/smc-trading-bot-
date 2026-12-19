@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 965.9790622660455,
-  "total_profit_usdt": -34.0209377339545,
+  "current_balance": 971.7561441315918,
+  "total_profit_usdt": -28.243855868408247,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -359,6 +359,13 @@
       "exit": 0.3810965,
       "profit": 4.366250438016533,
       "time": "2026-12-19 05:05"
+    },
+    {
+      "symbol": "SUI/USDT",
+      "entry": 0.5712,
+      "exit": 0.6157558400000002,
+      "profit": 5.777081865546238,
+      "time": "2026-12-19 07:08"
     }
   ],
   "losing_trades": [
@@ -1044,20 +1051,6 @@
     }
   ],
   "open_trades": [
-    {
-      "symbol": "SUI/USDT",
-      "entry": 0.5712,
-      "sl": 0.6064645,
-      "original_sl": 0.5552872,
-      "tp1": 0.5966604800000002,
-      "tp2": 0.6157558400000002,
-      "amount": 47.13,
-      "tp1_hit": true,
-      "profit_locked": 2.1007570420168165,
-      "highest_price": 0.6157,
-      "time": "2026-12-18 15:21",
-      "timestamp": 1797607263.2247088
-    },
     {
       "symbol": "JUP/USDT",
       "entry": 0.1961,
