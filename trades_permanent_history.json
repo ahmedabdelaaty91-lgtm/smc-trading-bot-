@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 983.1396828495967,
-  "total_profit_usdt": -16.86031715040329,
+  "current_balance": 980.9524811065999,
+  "total_profit_usdt": -19.047518893400166,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1123,23 +1123,17 @@
       "loss": -2.8854085370487583,
       "time": "2026-12-20 03:04",
       "timestamp": 1797735865.0245447
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "GAS/USDT",
       "entry": 0.8996,
-      "sl": 0.8791382,
-      "original_sl": 0.8791382,
-      "tp1": 0.9323388799999999,
-      "tp2": 0.9568930399999999,
-      "amount": 96.16,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.8996,
-      "time": "2026-12-19 04:52",
-      "timestamp": 1797655955.0272596
-    },
+      "exit": 0.8791382,
+      "loss": -2.187201742996885,
+      "time": "2026-12-20 04:04",
+      "timestamp": 1797739467.905776
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "KMNO/USDT",
       "entry": 0.017491,
@@ -1169,5 +1163,5 @@
       "timestamp": 1797730727.294242
     }
   ],
-  "cooldown_until": 1797743065.0245447
+  "cooldown_until": 1797746667.905776
 }
