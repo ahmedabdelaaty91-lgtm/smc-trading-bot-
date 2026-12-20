@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 984.3976898726712,
-  "total_profit_usdt": -15.602310127328735,
+  "current_balance": 982.1799101722539,
+  "total_profit_usdt": -17.820089827746102,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1138,23 +1138,16 @@
       "loss": -2.187201742996885,
       "time": "2026-12-20 04:04",
       "timestamp": 1797739467.905776
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "KMNO/USDT",
       "entry": 0.017491,
-      "sl": 0.017098733999999997,
-      "original_sl": 0.017098733999999997,
-      "tp1": 0.018118625600000004,
-      "tp2": 0.018589344800000004,
-      "amount": 98.89,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.017491,
-      "time": "2026-12-19 22:49",
-      "timestamp": 1797720545.3602026
+      "exit": 0.017098733999999997,
+      "loss": -2.2177797004173705,
+      "time": "2026-12-20 20:59",
+      "timestamp": 1797800345.3044434
     }
   ],
+  "open_trades": [],
   "cooldown_until": 1797746667.905776
 }
