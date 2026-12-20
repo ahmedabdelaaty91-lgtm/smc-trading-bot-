@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 990.9181450257503,
-  "total_profit_usdt": -9.081854974249694,
+  "current_balance": 988.3109909887507,
+  "total_profit_usdt": -11.689009011249254,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1099,6 +1099,14 @@
       "loss": -2.529047577092521,
       "time": "2026-12-20 02:03",
       "timestamp": 1797732229.1994703
+    },
+    {
+      "symbol": "ZEC/USDT",
+      "entry": 686.765,
+      "exit": 668.659002,
+      "loss": -2.607154036999556,
+      "time": "2026-12-20 02:05",
+      "timestamp": 1797732342.142713
     }
   ],
   "open_trades": [
@@ -1115,20 +1123,6 @@
       "highest_price": 0.8996,
       "time": "2026-12-19 04:52",
       "timestamp": 1797655955.0272596
-    },
-    {
-      "symbol": "ZEC/USDT",
-      "entry": 686.765,
-      "sl": 668.659002,
-      "original_sl": 668.659002,
-      "tp1": 715.7345968,
-      "tp2": 737.4617944,
-      "amount": 98.89,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 686.765,
-      "time": "2026-12-19 22:00",
-      "timestamp": 1797717612.090225
     },
     {
       "symbol": "PENDLE/USDT",
@@ -1187,5 +1181,5 @@
       "timestamp": 1797730727.294242
     }
   ],
-  "cooldown_until": 1797286357.8820791
+  "cooldown_until": 1797739542.142713
 }
