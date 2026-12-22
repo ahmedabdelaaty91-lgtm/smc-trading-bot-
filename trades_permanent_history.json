@@ -1148,6 +1148,21 @@
       "timestamp": 1797800345.3044434
     }
   ],
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "JUP/USDT",
+      "entry": 0.1908,
+      "sl": 0.1843306,
+      "original_sl": 0.1843306,
+      "tp1": 0.20115103999999998,
+      "tp2": 0.20891431999999996,
+      "amount": 98.22,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.1908,
+      "time": "2026-12-22 09:22",
+      "timestamp": 1797931339.4373536
+    }
+  ],
   "cooldown_until": 1797746667.905776
 }
