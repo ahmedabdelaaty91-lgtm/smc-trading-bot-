@@ -1162,6 +1162,20 @@
       "highest_price": 0.1908,
       "time": "2026-12-22 09:22",
       "timestamp": 1797931339.4373536
+    },
+    {
+      "symbol": "ATOM/USDT",
+      "entry": 0.92,
+      "sl": 0.889717,
+      "original_sl": 0.889717,
+      "tp1": 0.9684528000000001,
+      "tp2": 1.0047924000000001,
+      "amount": 98.22,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.92,
+      "time": "2026-12-22 16:04",
+      "timestamp": 1797955447.0629385
     }
   ],
   "cooldown_until": 1797746667.905776
