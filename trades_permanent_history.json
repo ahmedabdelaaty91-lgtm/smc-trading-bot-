@@ -1198,6 +1198,20 @@
       "highest_price": 42.61,
       "time": "2026-12-22 21:00",
       "timestamp": 1797973208.1883557
+    },
+    {
+      "symbol": "ADA/USDT",
+      "entry": 0.1266,
+      "sl": 0.1224546,
+      "original_sl": 0.1224546,
+      "tp1": 0.13323263999999999,
+      "tp2": 0.13820711999999996,
+      "amount": 97.88,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.1266,
+      "time": "2026-12-22 21:01",
+      "timestamp": 1797973266.824581
     }
   ],
   "cooldown_until": 1797746667.905776
