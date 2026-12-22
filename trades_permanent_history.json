@@ -1289,6 +1289,20 @@
       "highest_price": 0.01467,
       "time": "2026-12-22 22:31",
       "timestamp": 1797978674.96447
+    },
+    {
+      "symbol": "EPIC/USDT",
+      "entry": 0.0406,
+      "sl": 0.0395208,
+      "original_sl": 0.0395208,
+      "tp1": 0.04232671999999999,
+      "tp2": 0.04362175999999998,
+      "amount": 99.23,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.0406,
+      "time": "2026-12-22 23:00",
+      "timestamp": 1797980437.668243
     }
   ],
   "cooldown_until": 1797746667.905776
