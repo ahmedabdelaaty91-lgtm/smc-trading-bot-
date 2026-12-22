@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 983.382975810097,
-  "total_profit_usdt": -16.617024189902935,
+  "current_balance": 988.3507352264014,
+  "total_profit_usdt": -11.649264773598588,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -415,6 +415,13 @@
       "exit": 0.1316945,
       "profit": 4.533382556082147,
       "time": "2026-12-22 22:29"
+    },
+    {
+      "symbol": "ATOM/USDT",
+      "entry": 0.92,
+      "exit": 0.9646105,
+      "profit": 4.967759416304352,
+      "time": "2026-12-22 22:32"
     }
   ],
   "losing_trades": [
@@ -1164,20 +1171,6 @@
     }
   ],
   "open_trades": [
-    {
-      "symbol": "ATOM/USDT",
-      "entry": 0.92,
-      "sl": 0.9646105,
-      "original_sl": 0.889717,
-      "tp1": 0.9684528000000001,
-      "tp2": 1.0047924000000001,
-      "amount": 49.11,
-      "tp1_hit": true,
-      "profit_locked": 2.5864315304347865,
-      "highest_price": 0.9793,
-      "time": "2026-12-22 16:04",
-      "timestamp": 1797955447.0629385
-    },
     {
       "symbol": "AVAX/USDT",
       "entry": 5.742,
