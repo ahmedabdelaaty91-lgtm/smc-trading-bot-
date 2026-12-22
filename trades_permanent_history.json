@@ -1275,6 +1275,20 @@
       "highest_price": 9.76e-05,
       "time": "2026-12-22 22:01",
       "timestamp": 1797976911.3583891
+    },
+    {
+      "symbol": "PENDLE/USDT",
+      "entry": 0.9421,
+      "sl": 0.9172618,
+      "original_sl": 0.9172618,
+      "tp1": 0.9818411200000001,
+      "tp2": 1.0116469600000002,
+      "amount": 98.34,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.9421,
+      "time": "2026-12-22 22:31",
+      "timestamp": 1797978672.5890186
     }
   ],
   "cooldown_until": 1797746667.905776
