@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 983.8957492186292,
-  "total_profit_usdt": -16.104250781370723,
+  "current_balance": 981.3030429369182,
+  "total_profit_usdt": -18.69695706308181,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1199,6 +1199,14 @@
       "loss": -2.832156996010326,
       "time": "2026-12-23 01:33",
       "timestamp": 1797989591.9743345
+    },
+    {
+      "symbol": "PENDLE/USDT",
+      "entry": 0.9421,
+      "exit": 0.9172618,
+      "loss": -2.5927062817110746,
+      "time": "2026-12-23 02:52",
+      "timestamp": 1797994361.6021626
     }
   ],
   "open_trades": [
@@ -1273,20 +1281,6 @@
       "timestamp": 1797976911.3583891
     },
     {
-      "symbol": "PENDLE/USDT",
-      "entry": 0.9421,
-      "sl": 0.9172618,
-      "original_sl": 0.9172618,
-      "tp1": 0.9818411200000001,
-      "tp2": 1.0116469600000002,
-      "amount": 98.34,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.9421,
-      "time": "2026-12-22 22:31",
-      "timestamp": 1797978672.5890186
-    },
-    {
       "symbol": "EPIC/USDT",
       "entry": 0.0406,
       "sl": 0.0395208,
@@ -1301,5 +1295,5 @@
       "timestamp": 1797980437.668243
     }
   ],
-  "cooldown_until": 1797996791.9743345
+  "cooldown_until": 1798001561.6021626
 }
