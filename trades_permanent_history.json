@@ -1315,6 +1315,20 @@
       "highest_price": 0.3478,
       "time": "2026-12-23 18:24",
       "timestamp": 1798050278.1803563
+    },
+    {
+      "symbol": "TIA/USDT",
+      "entry": 0.2376,
+      "sl": 0.2321348,
+      "original_sl": 0.2321348,
+      "tp1": 0.24634432,
+      "tp2": 0.25290256,
+      "amount": 97.87,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.2376,
+      "time": "2026-12-23 18:59",
+      "timestamp": 1798052376.4483063
     }
   ],
   "cooldown_until": 1798001561.6021626
