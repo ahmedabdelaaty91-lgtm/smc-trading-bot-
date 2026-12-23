@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 986.7279062146396,
-  "total_profit_usdt": -13.272093785360397,
+  "current_balance": 983.8957492186292,
+  "total_profit_usdt": -16.104250781370723,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1191,6 +1191,14 @@
       "loss": -3.0541431346182506,
       "time": "2026-12-23 00:37",
       "timestamp": 1797986253.7440293
+    },
+    {
+      "symbol": "LTC/USDT",
+      "entry": 42.61,
+      "exit": 41.37708,
+      "loss": -2.832156996010326,
+      "time": "2026-12-23 01:33",
+      "timestamp": 1797989591.9743345
     }
   ],
   "open_trades": [
@@ -1207,20 +1215,6 @@
       "highest_price": 5.742,
       "time": "2026-12-22 21:00",
       "timestamp": 1797973204.973928
-    },
-    {
-      "symbol": "LTC/USDT",
-      "entry": 42.61,
-      "sl": 41.37708,
-      "original_sl": 41.37708,
-      "tp1": 44.582672,
-      "tp2": 46.062176,
-      "amount": 97.88,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 42.61,
-      "time": "2026-12-22 21:00",
-      "timestamp": 1797973208.1883557
     },
     {
       "symbol": "ICP/USDT",
@@ -1307,5 +1301,5 @@
       "timestamp": 1797980437.668243
     }
   ],
-  "cooldown_until": 1797993453.7440293
+  "cooldown_until": 1797996791.9743345
 }
