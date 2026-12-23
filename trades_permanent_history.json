@@ -1343,6 +1343,20 @@
       "highest_price": 0.3811,
       "time": "2026-12-23 19:00",
       "timestamp": 1798052459.6186893
+    },
+    {
+      "symbol": "ONDO/USDT",
+      "entry": 0.16119,
+      "sl": 0.15560816,
+      "original_sl": 0.15560816,
+      "tp1": 0.170120944,
+      "tp2": 0.176819152,
+      "amount": 97.87,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.16119,
+      "time": "2026-12-23 19:19",
+      "timestamp": 1798053557.615424
     }
   ],
   "cooldown_until": 1798001561.6021626
