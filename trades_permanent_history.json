@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 975.3099695410815,
-  "total_profit_usdt": -24.690030458918443,
+  "current_balance": 983.0139640786032,
+  "total_profit_usdt": -16.98603592139682,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -429,6 +429,20 @@
       "exit": 0.249796,
       "profit": 3.902617762938235,
       "time": "2026-12-22 22:33"
+    },
+    {
+      "symbol": "TIA/USDT",
+      "entry": 0.2376,
+      "exit": 0.246841,
+      "profit": 3.70436801010101,
+      "time": "2026-12-24 15:40"
+    },
+    {
+      "symbol": "AERO/USDT",
+      "entry": 0.3811,
+      "exit": 0.395379,
+      "profit": 3.9996265274206113,
+      "time": "2026-12-24 15:40"
     }
   ],
   "losing_trades": [
@@ -1309,34 +1323,6 @@
       "highest_price": 0.3656,
       "time": "2026-12-23 18:24",
       "timestamp": 1798050278.1803563
-    },
-    {
-      "symbol": "TIA/USDT",
-      "entry": 0.2376,
-      "sl": 0.246841,
-      "original_sl": 0.2321348,
-      "tp1": 0.24634432,
-      "tp2": 0.25290256,
-      "amount": 48.94,
-      "tp1_hit": true,
-      "profit_locked": 1.8009398114478115,
-      "highest_price": 0.2506,
-      "time": "2026-12-23 18:59",
-      "timestamp": 1798052376.4483063
-    },
-    {
-      "symbol": "AERO/USDT",
-      "entry": 0.3811,
-      "sl": 0.395379,
-      "original_sl": 0.37055740000000004,
-      "tp1": 0.3979681599999999,
-      "tp2": 0.41061927999999986,
-      "amount": 48.94,
-      "tp1_hit": true,
-      "profit_locked": 2.1659496447126623,
-      "highest_price": 0.4014,
-      "time": "2026-12-23 19:00",
-      "timestamp": 1798052459.6186893
     },
     {
       "symbol": "ONDO/USDT",
