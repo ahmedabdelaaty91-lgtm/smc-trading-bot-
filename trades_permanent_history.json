@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 983.5566444177467,
-  "total_profit_usdt": -16.443355582253247,
+  "current_balance": 988.5875860722226,
+  "total_profit_usdt": -11.412413927777436,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -450,6 +450,13 @@
       "exit": 1.471,
       "profit": 1.1444016506189907,
       "time": "2026-12-24 16:25"
+    },
+    {
+      "symbol": "AVAX/USDT",
+      "entry": 5.742,
+      "exit": 6.023275,
+      "profit": 5.030941654475798,
+      "time": "2026-12-24 17:34"
     }
   ],
   "losing_trades": [
@@ -1255,20 +1262,6 @@
     }
   ],
   "open_trades": [
-    {
-      "symbol": "AVAX/USDT",
-      "entry": 5.742,
-      "sl": 6.023275,
-      "original_sl": 5.54888,
-      "tp1": 6.050992000000001,
-      "tp2": 6.282736000000001,
-      "amount": 48.94,
-      "tp1_hit": true,
-      "profit_locked": 2.63358907697667,
-      "highest_price": 6.115,
-      "time": "2026-12-22 21:00",
-      "timestamp": 1797973204.973928
-    },
     {
       "symbol": "VTHO/USDT",
       "entry": 0.000357,
