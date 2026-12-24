@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 988.5875860722226,
-  "total_profit_usdt": -11.412413927777436,
+  "current_balance": 992.1622073994221,
+  "total_profit_usdt": -7.837792600577899,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -457,6 +457,13 @@
       "exit": 6.023275,
       "profit": 5.030941654475798,
       "time": "2026-12-24 17:34"
+    },
+    {
+      "symbol": "APT/USDT",
+      "entry": 0.3478,
+      "exit": 0.360116,
+      "profit": 3.5746213271995364,
+      "time": "2026-12-24 17:53"
     }
   ],
   "losing_trades": [
@@ -1289,20 +1296,6 @@
       "highest_price": 1.498,
       "time": "2026-12-22 21:18",
       "timestamp": 1797974287.7482963
-    },
-    {
-      "symbol": "APT/USDT",
-      "entry": 0.3478,
-      "sl": 0.360116,
-      "original_sl": 0.3396194,
-      "tp1": 0.36088896,
-      "tp2": 0.3707056799999999,
-      "amount": 48.94,
-      "tp1_hit": true,
-      "profit_locked": 1.841599360552039,
-      "highest_price": 0.3656,
-      "time": "2026-12-23 18:24",
-      "timestamp": 1798050278.1803563
     },
     {
       "symbol": "ONDO/USDT",
