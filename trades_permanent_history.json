@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 992.1622073994221,
-  "total_profit_usdt": -7.837792600577899,
+  "current_balance": 995.6438762911063,
+  "total_profit_usdt": -4.356123708893762,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -464,6 +464,13 @@
       "exit": 0.360116,
       "profit": 3.5746213271995364,
       "time": "2026-12-24 17:53"
+    },
+    {
+      "symbol": "CAKE/USDT",
+      "entry": 1.431,
+      "exit": 1.47553,
+      "profit": 3.4816688916841443,
+      "time": "2026-12-24 18:29"
     }
   ],
   "losing_trades": [
@@ -1282,20 +1289,6 @@
       "highest_price": 0.000381,
       "time": "2026-12-22 21:09",
       "timestamp": 1797973741.1039548
-    },
-    {
-      "symbol": "CAKE/USDT",
-      "entry": 1.431,
-      "sl": 1.47553,
-      "original_sl": 1.3952039999999999,
-      "tp1": 1.4882736000000003,
-      "tp2": 1.5312288000000005,
-      "amount": 48.94,
-      "tp1_hit": true,
-      "profit_locked": 1.958749115303992,
-      "highest_price": 1.498,
-      "time": "2026-12-22 21:18",
-      "timestamp": 1797974287.7482963
     },
     {
       "symbol": "ONDO/USDT",
