@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 984.1583657292222,
-  "total_profit_usdt": -15.841634270777831,
+  "current_balance": 983.5566444177467,
+  "total_profit_usdt": -16.443355582253247,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1244,6 +1244,14 @@
       "loss": -3.3554129032258055,
       "time": "2026-12-24 04:42",
       "timestamp": 1798087375.2626507
+    },
+    {
+      "symbol": "HMSTR/USDT",
+      "entry": 9.76e-05,
+      "exit": 9.7e-05,
+      "loss": -0.6017213114754109,
+      "time": "2026-12-24 17:08",
+      "timestamp": 1798132124.710851
     }
   ],
   "open_trades": [
@@ -1288,20 +1296,6 @@
       "highest_price": 1.498,
       "time": "2026-12-22 21:18",
       "timestamp": 1797974287.7482963
-    },
-    {
-      "symbol": "HMSTR/USDT",
-      "entry": 9.76e-05,
-      "sl": 9.431100000000001e-05,
-      "original_sl": 9.431100000000001e-05,
-      "tp1": 0.00010286239999999998,
-      "tp2": 0.00010680919999999996,
-      "amount": 97.88,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 9.76e-05,
-      "time": "2026-12-22 22:01",
-      "timestamp": 1797976911.3583891
     },
     {
       "symbol": "APT/USDT",
