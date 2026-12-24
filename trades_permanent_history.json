@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 990.9214175132546,
-  "total_profit_usdt": -9.078582486745432,
+  "current_balance": 995.3351749138149,
+  "total_profit_usdt": -4.664825086185203,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -471,6 +471,13 @@
       "exit": 1.47553,
       "profit": 3.4816688916841443,
       "time": "2026-12-24 18:29"
+    },
+    {
+      "symbol": "VTHO/USDT",
+      "entry": 0.000357,
+      "exit": 0.00037528,
+      "profit": 4.413757400560218,
+      "time": "2026-12-24 22:43"
     }
   ],
   "losing_trades": [
@@ -1292,20 +1299,6 @@
     }
   ],
   "open_trades": [
-    {
-      "symbol": "VTHO/USDT",
-      "entry": 0.000357,
-      "sl": 0.00037528,
-      "original_sl": 0.00034830200000000004,
-      "tp1": 0.00037091679999999994,
-      "tp2": 0.0003813543999999999,
-      "amount": 48.94,
-      "tp1_hit": true,
-      "profit_locked": 1.9078100616246418,
-      "highest_price": 0.000381,
-      "time": "2026-12-22 21:09",
-      "timestamp": 1797973741.1039548
-    },
     {
       "symbol": "ONDO/USDT",
       "entry": 0.16119,
