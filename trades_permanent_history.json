@@ -1352,6 +1352,20 @@
       "highest_price": 0.2437,
       "time": "2026-12-24 17:00",
       "timestamp": 1798131626.667385
+    },
+    {
+      "symbol": "CETUS/USDT",
+      "entry": 0.01305,
+      "sl": 0.01271452,
+      "original_sl": 0.01271452,
+      "tp1": 0.013586768000000003,
+      "tp2": 0.013989344000000003,
+      "amount": 99.22,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.01305,
+      "time": "2026-12-24 18:12",
+      "timestamp": 1798135924.388729
     }
   ],
   "cooldown_until": 1798001561.6021626
