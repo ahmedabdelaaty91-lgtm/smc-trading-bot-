@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 978.6653824443074,
-  "total_profit_usdt": -21.33461755569263,
+  "current_balance": 975.3099695410815,
+  "total_profit_usdt": -24.690030458918443,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1215,6 +1215,14 @@
       "loss": -2.6376604926108267,
       "time": "2026-12-23 14:48",
       "timestamp": 1798037317.2697406
+    },
+    {
+      "symbol": "BANANA/USDT",
+      "entry": 2.48,
+      "exit": 2.3952,
+      "loss": -3.3554129032258055,
+      "time": "2026-12-24 04:42",
+      "timestamp": 1798087375.2626507
     }
   ],
   "open_trades": [
@@ -1287,20 +1295,6 @@
       "highest_price": 9.76e-05,
       "time": "2026-12-22 22:01",
       "timestamp": 1797976911.3583891
-    },
-    {
-      "symbol": "BANANA/USDT",
-      "entry": 2.48,
-      "sl": 2.3952,
-      "original_sl": 2.3952,
-      "tp1": 2.61568,
-      "tp2": 2.71744,
-      "amount": 98.13,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 2.48,
-      "time": "2026-12-23 13:43",
-      "timestamp": 1798033409.9033663
     },
     {
       "symbol": "APT/USDT",
