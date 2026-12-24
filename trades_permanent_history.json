@@ -1229,14 +1229,14 @@
     {
       "symbol": "AVAX/USDT",
       "entry": 5.742,
-      "sl": 6.0085,
+      "sl": 6.01244,
       "original_sl": 5.54888,
       "tp1": 6.050992000000001,
       "tp2": 6.282736000000001,
       "amount": 48.94,
       "tp1_hit": true,
       "profit_locked": 2.63358907697667,
-      "highest_price": 6.1,
+      "highest_price": 6.104,
       "time": "2026-12-22 21:00",
       "timestamp": 1797973204.973928
     },
