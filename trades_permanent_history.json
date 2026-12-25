@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 993.6195946624164,
-  "total_profit_usdt": -6.380405337583625,
+  "current_balance": 991.3933726216001,
+  "total_profit_usdt": -8.606627378399963,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1311,6 +1311,14 @@
       "loss": -2.340967061994612,
       "time": "2026-12-25 14:46",
       "timestamp": 1798210010.5446055
+    },
+    {
+      "symbol": "TRUMP/USDT",
+      "entry": 0.784,
+      "exit": 0.766464,
+      "loss": -2.2262220408163262,
+      "time": "2026-12-25 15:06",
+      "timestamp": 1798211212.9576023
     }
   ],
   "open_trades": [
@@ -1369,21 +1377,7 @@
       "highest_price": 1.519,
       "time": "2026-12-25 06:06",
       "timestamp": 1798178786.669096
-    },
-    {
-      "symbol": "TRUMP/USDT",
-      "entry": 0.784,
-      "sl": 0.766464,
-      "original_sl": 0.766464,
-      "tp1": 0.8120576,
-      "tp2": 0.8331008,
-      "amount": 99.53,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.784,
-      "time": "2026-12-25 07:02",
-      "timestamp": 1798182173.057944
     }
   ],
-  "cooldown_until": 1798151057.8059554
+  "cooldown_until": 1798218412.9576023
 }
