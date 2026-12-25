@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 989.169455942329,
-  "total_profit_usdt": -10.830544057670977,
+  "current_balance": 988.2304053159702,
+  "total_profit_usdt": -11.769594684029812,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1327,23 +1327,17 @@
       "loss": -2.2239166792710208,
       "time": "2026-12-25 15:10",
       "timestamp": 1798211424.8114355
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "ATOM/USDT",
       "entry": 0.9659,
-      "sl": 0.9367228,
-      "original_sl": 0.9367228,
-      "tp1": 1.01258352,
-      "tp2": 1.04759616,
-      "amount": 97.53,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.9659,
-      "time": "2026-12-24 07:04",
-      "timestamp": 1798095888.115394
-    },
+      "exit": 0.9566,
+      "loss": -0.9390506263588339,
+      "time": "2026-12-25 23:09",
+      "timestamp": 1798240169.3903325
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "MANTRA/USDT",
       "entry": 0.00124,
