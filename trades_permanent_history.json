@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 991.3933726216001,
-  "total_profit_usdt": -8.606627378399963,
+  "current_balance": 989.169455942329,
+  "total_profit_usdt": -10.830544057670977,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1319,6 +1319,14 @@
       "loss": -2.2262220408163262,
       "time": "2026-12-25 15:06",
       "timestamp": 1798211212.9576023
+    },
+    {
+      "symbol": "HYPE/USDT",
+      "entry": 70.346,
+      "exit": 68.77417600000001,
+      "loss": -2.2239166792710208,
+      "time": "2026-12-25 15:10",
+      "timestamp": 1798211424.8114355
     }
   ],
   "open_trades": [
@@ -1351,20 +1359,6 @@
       "timestamp": 1798128449.9063926
     },
     {
-      "symbol": "HYPE/USDT",
-      "entry": 70.346,
-      "sl": 68.77417600000001,
-      "original_sl": 68.77417600000001,
-      "tp1": 72.86091839999999,
-      "tp2": 74.74710719999999,
-      "amount": 99.53,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 70.346,
-      "time": "2026-12-24 23:40",
-      "timestamp": 1798155628.0318804
-    },
-    {
       "symbol": "CAKE/USDT",
       "entry": 1.519,
       "sl": 1.481032,
@@ -1379,5 +1373,5 @@
       "timestamp": 1798178786.669096
     }
   ],
-  "cooldown_until": 1798218412.9576023
+  "cooldown_until": 1798218624.8114355
 }
