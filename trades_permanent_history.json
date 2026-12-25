@@ -1382,6 +1382,20 @@
       "highest_price": 0.784,
       "time": "2026-12-25 07:02",
       "timestamp": 1798182173.057944
+    },
+    {
+      "symbol": "IMX/USDT",
+      "entry": 0.0742,
+      "sl": 0.0724548,
+      "original_sl": 0.0724548,
+      "tp1": 0.07699232,
+      "tp2": 0.07908656000000001,
+      "amount": 99.53,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.0742,
+      "time": "2026-12-25 07:05",
+      "timestamp": 1798182346.0901427
     }
   ],
   "cooldown_until": 1798151057.8059554
