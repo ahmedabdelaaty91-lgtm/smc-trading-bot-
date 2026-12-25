@@ -1354,6 +1354,20 @@
       "highest_price": 70.346,
       "time": "2026-12-24 23:40",
       "timestamp": 1798155628.0318804
+    },
+    {
+      "symbol": "CAKE/USDT",
+      "entry": 1.519,
+      "sl": 1.481032,
+      "original_sl": 1.481032,
+      "tp1": 1.5797488,
+      "tp2": 1.6253103999999998,
+      "amount": 99.53,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 1.519,
+      "time": "2026-12-25 06:06",
+      "timestamp": 1798178786.669096
     }
   ],
   "cooldown_until": 1798151057.8059554
