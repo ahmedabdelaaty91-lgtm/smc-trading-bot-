@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 983.1870200213104,
-  "total_profit_usdt": -16.812979978689583,
+  "current_balance": 980.9897438694117,
+  "total_profit_usdt": -19.010256130588317,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1351,6 +1351,14 @@
       "loss": -2.48779133640553,
       "time": "2026-12-26 04:14",
       "timestamp": 1798258484.872558
+    },
+    {
+      "symbol": "EPIC/USDT",
+      "entry": 0.0395,
+      "exit": 0.0386226,
+      "loss": -2.1972761518987354,
+      "time": "2026-12-26 04:31",
+      "timestamp": 1798259508.3725982
     }
   ],
   "open_trades": [
@@ -1369,20 +1377,6 @@
       "timestamp": 1798128449.9063926
     },
     {
-      "symbol": "EPIC/USDT",
-      "entry": 0.0395,
-      "sl": 0.0386226,
-      "original_sl": 0.0386226,
-      "tp1": 0.040903840000000004,
-      "tp2": 0.04195672,
-      "amount": 98.92,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.0395,
-      "time": "2026-12-25 19:08",
-      "timestamp": 1798225692.151523
-    },
-    {
       "symbol": "XAI/USDT",
       "entry": 0.00451,
       "sl": 0.00437124,
@@ -1397,5 +1391,5 @@
       "timestamp": 1798250425.5742276
     }
   ],
-  "cooldown_until": 1798265684.872558
+  "cooldown_until": 1798266708.3725982
 }
