@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 974.5881049365743,
-  "total_profit_usdt": -25.41189506342576,
+  "current_balance": 971.7808432746024,
+  "total_profit_usdt": -28.219156725397596,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1375,23 +1375,17 @@
       "loss": -3.361225806451626,
       "time": "2026-12-26 17:41",
       "timestamp": 1798306902.573798
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "CRV/USDT",
       "entry": 0.142,
-      "sl": 0.13792359999999998,
-      "original_sl": 0.13792359999999998,
-      "tp1": 0.14852224,
-      "tp2": 0.15341392,
-      "amount": 97.79,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.142,
-      "time": "2026-12-26 14:03",
-      "timestamp": 1798293798.2451344
-    },
+      "exit": 0.13792359999999998,
+      "loss": -2.807261661971837,
+      "time": "2026-12-26 20:52",
+      "timestamp": 1798318326.721056
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "AVA/USDT",
       "entry": 0.1792,
