@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 985.674811357716,
-  "total_profit_usdt": -14.325188642284076,
+  "current_balance": 983.1870200213104,
+  "total_profit_usdt": -16.812979978689583,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1343,6 +1343,14 @@
       "loss": -2.5555939582542893,
       "time": "2026-12-26 03:58",
       "timestamp": 1798257507.7536771
+    },
+    {
+      "symbol": "CAKE/USDT",
+      "entry": 1.519,
+      "exit": 1.481032,
+      "loss": -2.48779133640553,
+      "time": "2026-12-26 04:14",
+      "timestamp": 1798258484.872558
     }
   ],
   "open_trades": [
@@ -1359,20 +1367,6 @@
       "highest_price": 0.00124,
       "time": "2026-12-24 16:07",
       "timestamp": 1798128449.9063926
-    },
-    {
-      "symbol": "CAKE/USDT",
-      "entry": 1.519,
-      "sl": 1.481032,
-      "original_sl": 1.481032,
-      "tp1": 1.5797488,
-      "tp2": 1.6253103999999998,
-      "amount": 99.53,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 1.519,
-      "time": "2026-12-25 06:06",
-      "timestamp": 1798178786.669096
     },
     {
       "symbol": "EPIC/USDT",
@@ -1403,5 +1397,5 @@
       "timestamp": 1798250425.5742276
     }
   ],
-  "cooldown_until": 1798218624.8114355
+  "cooldown_until": 1798265684.872558
 }
