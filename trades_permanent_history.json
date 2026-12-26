@@ -1413,6 +1413,20 @@
       "highest_price": 0.00454,
       "time": "2026-12-26 19:06",
       "timestamp": 1798312011.4920921
+    },
+    {
+      "symbol": "GRT/USDT",
+      "entry": 0.01423,
+      "sl": 0.01389216,
+      "original_sl": 0.01389216,
+      "tp1": 0.014770543999999998,
+      "tp2": 0.015175951999999996,
+      "amount": 97.18,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.01423,
+      "time": "2026-12-26 22:09",
+      "timestamp": 1798322998.375842
     }
   ],
   "cooldown_until": 1798266708.3725982
