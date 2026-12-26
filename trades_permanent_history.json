@@ -1383,6 +1383,20 @@
       "highest_price": 0.00124,
       "time": "2026-12-24 16:07",
       "timestamp": 1798128449.9063926
+    },
+    {
+      "symbol": "CRV/USDT",
+      "entry": 0.142,
+      "sl": 0.13792359999999998,
+      "original_sl": 0.13792359999999998,
+      "tp1": 0.14852224,
+      "tp2": 0.15341392,
+      "amount": 97.79,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.142,
+      "time": "2026-12-26 14:03",
+      "timestamp": 1798293798.2451344
     }
   ],
   "cooldown_until": 1798266708.3725982
