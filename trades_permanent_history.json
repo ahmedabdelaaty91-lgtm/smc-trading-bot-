@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 977.9493307430258,
-  "total_profit_usdt": -22.050669256974146,
+  "current_balance": 974.5881049365743,
+  "total_profit_usdt": -25.41189506342576,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1367,23 +1367,17 @@
       "loss": -3.040413126385807,
       "time": "2026-12-26 06:50",
       "timestamp": 1798267851.9851441
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "MANTRA/USDT",
       "entry": 0.00124,
-      "sl": 0.0011975999999999998,
-      "original_sl": 0.0011975999999999998,
-      "tp1": 0.0013078400000000002,
-      "tp2": 0.0013587200000000005,
-      "amount": 98.3,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.00124,
-      "time": "2026-12-24 16:07",
-      "timestamp": 1798128449.9063926
-    },
+      "exit": 0.0011975999999999998,
+      "loss": -3.361225806451626,
+      "time": "2026-12-26 17:41",
+      "timestamp": 1798306902.573798
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "CRV/USDT",
       "entry": 0.142,
