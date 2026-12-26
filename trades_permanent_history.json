@@ -1393,6 +1393,20 @@
       "highest_price": 0.2635,
       "time": "2026-12-26 01:04",
       "timestamp": 1798247099.3796191
+    },
+    {
+      "symbol": "XAI/USDT",
+      "entry": 0.00451,
+      "sl": 0.00437124,
+      "original_sl": 0.00437124,
+      "tp1": 0.004732016,
+      "tp2": 0.004898528,
+      "amount": 98.82,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.00451,
+      "time": "2026-12-26 02:00",
+      "timestamp": 1798250425.5742276
     }
   ],
   "cooldown_until": 1798218624.8114355
