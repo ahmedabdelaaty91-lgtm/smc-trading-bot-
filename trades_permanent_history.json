@@ -1397,6 +1397,20 @@
       "highest_price": 0.142,
       "time": "2026-12-26 14:03",
       "timestamp": 1798293798.2451344
+    },
+    {
+      "symbol": "AVA/USDT",
+      "entry": 0.1792,
+      "sl": 0.1739514,
+      "original_sl": 0.1739514,
+      "tp1": 0.18759775999999997,
+      "tp2": 0.19389607999999997,
+      "amount": 97.79,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.1792,
+      "time": "2026-12-26 14:42",
+      "timestamp": 1798296165.8323638
     }
   ],
   "cooldown_until": 1798266708.3725982
