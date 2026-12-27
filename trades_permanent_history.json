@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 969.4736548557689,
-  "total_profit_usdt": -30.526345144231044,
+  "current_balance": 966.609477433894,
+  "total_profit_usdt": -33.39052256610606,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1391,23 +1391,17 @@
       "loss": -2.307188418833444,
       "time": "2026-12-27 02:19",
       "timestamp": 1798337981.0844245
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "AVA/USDT",
       "entry": 0.1792,
-      "sl": 0.1739514,
-      "original_sl": 0.1739514,
-      "tp1": 0.18759775999999997,
-      "tp2": 0.19389607999999997,
-      "amount": 97.79,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.1792,
-      "time": "2026-12-26 14:42",
-      "timestamp": 1798296165.8323638
-    },
+      "exit": 0.1739514,
+      "loss": -2.864177421874996,
+      "time": "2026-12-27 02:32",
+      "timestamp": 1798338746.8670504
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "XAI/USDT",
       "entry": 0.00454,
@@ -1437,5 +1431,5 @@
       "timestamp": 1798326318.2029004
     }
   ],
-  "cooldown_until": 1798266708.3725982
+  "cooldown_until": 1798345946.8670504
 }
