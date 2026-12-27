@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 971.7808432746024,
-  "total_profit_usdt": -28.219156725397596,
+  "current_balance": 969.4736548557689,
+  "total_profit_usdt": -30.526345144231044,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1383,6 +1383,14 @@
       "loss": -2.807261661971837,
       "time": "2026-12-26 20:52",
       "timestamp": 1798318326.721056
+    },
+    {
+      "symbol": "GRT/USDT",
+      "entry": 0.01423,
+      "exit": 0.01389216,
+      "loss": -2.307188418833444,
+      "time": "2026-12-27 02:19",
+      "timestamp": 1798337981.0844245
     }
   ],
   "open_trades": [
@@ -1413,20 +1421,6 @@
       "highest_price": 0.00454,
       "time": "2026-12-26 19:06",
       "timestamp": 1798312011.4920921
-    },
-    {
-      "symbol": "GRT/USDT",
-      "entry": 0.01423,
-      "sl": 0.01389216,
-      "original_sl": 0.01389216,
-      "tp1": 0.014770543999999998,
-      "tp2": 0.015175951999999996,
-      "amount": 97.18,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.01423,
-      "time": "2026-12-26 22:09",
-      "timestamp": 1798322998.375842
     },
     {
       "symbol": "CETUS/USDT",
