@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 961.1202031452182,
-  "total_profit_usdt": -38.87979685478186,
+  "current_balance": 958.9724932646986,
+  "total_profit_usdt": -41.02750673530133,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1415,6 +1415,14 @@
       "loss": -3.194283700440513,
       "time": "2026-12-27 22:33",
       "timestamp": 1798410815.486917
+    },
+    {
+      "symbol": "SUI/USDT",
+      "entry": 0.5775,
+      "exit": 0.5646684,
+      "loss": -2.1477098805194896,
+      "time": "2026-12-27 22:35",
+      "timestamp": 1798410901.508687
     }
   ],
   "open_trades": [
@@ -1431,21 +1439,7 @@
       "highest_price": 0.01306,
       "time": "2026-12-26 23:05",
       "timestamp": 1798326318.2029004
-    },
-    {
-      "symbol": "SUI/USDT",
-      "entry": 0.5775,
-      "sl": 0.5646684,
-      "original_sl": 0.5646684,
-      "tp1": 0.5980305600000001,
-      "tp2": 0.6134284800000002,
-      "amount": 96.66,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.5775,
-      "time": "2026-12-27 08:29",
-      "timestamp": 1798360189.5804348
     }
   ],
-  "cooldown_until": 1798345946.8670504
+  "cooldown_until": 1798418101.508687
 }
