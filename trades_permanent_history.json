@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 964.3144868456586,
-  "total_profit_usdt": -35.68551315434135,
+  "current_balance": 961.1202031452182,
+  "total_profit_usdt": -38.87979685478186,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1407,23 +1407,17 @@
       "loss": -2.294990588235286,
       "time": "2026-12-27 16:17",
       "timestamp": 1798388221.1663818
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "XAI/USDT",
       "entry": 0.00454,
-      "sl": 0.0043912000000000005,
-      "original_sl": 0.0043912000000000005,
-      "tp1": 0.004778079999999999,
-      "tp2": 0.004956639999999997,
-      "amount": 97.46,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.00454,
-      "time": "2026-12-26 19:06",
-      "timestamp": 1798312011.4920921
-    },
+      "exit": 0.0043912000000000005,
+      "loss": -3.194283700440513,
+      "time": "2026-12-27 22:33",
+      "timestamp": 1798410815.486917
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "CETUS/USDT",
       "entry": 0.01306,
