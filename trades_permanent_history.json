@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 958.9724932646986,
-  "total_profit_usdt": -41.02750673530133,
+  "current_balance": 956.7730702631673,
+  "total_profit_usdt": -43.226929736832716,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1423,23 +1423,16 @@
       "loss": -2.1477098805194896,
       "time": "2026-12-27 22:35",
       "timestamp": 1798410901.508687
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "CETUS/USDT",
       "entry": 0.01306,
-      "sl": 0.012764419999999999,
-      "original_sl": 0.012764419999999999,
-      "tp1": 0.013532928000000003,
-      "tp2": 0.013887624000000006,
-      "amount": 97.18,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.01306,
-      "time": "2026-12-26 23:05",
-      "timestamp": 1798326318.2029004
+      "exit": 0.012764419999999999,
+      "loss": -2.1994230015314074,
+      "time": "2026-12-28 12:40",
+      "timestamp": 1798461617.2887022
     }
   ],
+  "open_trades": [],
   "cooldown_until": 1798418101.508687
 }
