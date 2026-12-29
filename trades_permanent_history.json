@@ -1489,6 +1489,20 @@
       "highest_price": 0.1079,
       "time": "2026-12-29 01:03",
       "timestamp": 1798506217.919734
+    },
+    {
+      "symbol": "WLD/USDT",
+      "entry": 0.2495,
+      "sl": 0.24311280000000002,
+      "original_sl": 0.24311280000000002,
+      "tp1": 0.25971952,
+      "tp2": 0.2673841599999999,
+      "amount": 95.68,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.2495,
+      "time": "2026-12-29 02:01",
+      "timestamp": 1798509697.8735814
     }
   ],
   "cooldown_until": 1798418101.508687
