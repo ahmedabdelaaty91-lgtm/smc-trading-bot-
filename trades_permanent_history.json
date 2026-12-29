@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 954.9258547769824,
-  "total_profit_usdt": -45.07414522301755,
+  "current_balance": 952.7001162949584,
+  "total_profit_usdt": -47.29988370504154,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1454,6 +1454,14 @@
       "loss": -2.268757269317343,
       "time": "2026-12-29 11:50",
       "timestamp": 1798545001.0071843
+    },
+    {
+      "symbol": "FET/USDT",
+      "entry": 0.0751,
+      "exit": 0.073353,
+      "loss": -2.2257384820239663,
+      "time": "2026-12-29 12:09",
+      "timestamp": 1798546183.9007187
     }
   ],
   "open_trades": [
@@ -1470,20 +1478,6 @@
       "highest_price": 0.04511,
       "time": "2026-12-29 00:22",
       "timestamp": 1798503734.6399763
-    },
-    {
-      "symbol": "FET/USDT",
-      "entry": 0.0751,
-      "sl": 0.073353,
-      "original_sl": 0.073353,
-      "tp1": 0.0778952,
-      "tp2": 0.0799916,
-      "amount": 95.68,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.0751,
-      "time": "2026-12-29 00:22",
-      "timestamp": 1798503742.9591048
     },
     {
       "symbol": "JASMY/USDT",
@@ -1528,5 +1522,5 @@
       "timestamp": 1798519752.677507
     }
   ],
-  "cooldown_until": 1798552201.0071843
+  "cooldown_until": 1798553383.9007187
 }
