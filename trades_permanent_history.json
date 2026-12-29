@@ -1517,6 +1517,20 @@
       "highest_price": 0.1333,
       "time": "2026-12-29 04:45",
       "timestamp": 1798519555.0975266
+    },
+    {
+      "symbol": "FLOW/USDT",
+      "entry": 0.0119,
+      "sl": 0.0115768,
+      "original_sl": 0.0115768,
+      "tp1": 0.012417120000000002,
+      "tp2": 0.012804960000000004,
+      "amount": 95.68,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.0119,
+      "time": "2026-12-29 04:47",
+      "timestamp": 1798519648.9174604
     }
   ],
   "cooldown_until": 1798418101.508687
