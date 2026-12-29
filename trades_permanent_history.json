@@ -1433,6 +1433,21 @@
       "timestamp": 1798461617.2887022
     }
   ],
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "MANA/USDT",
+      "entry": 0.04511,
+      "sl": 0.044031759999999996,
+      "original_sl": 0.044031759999999996,
+      "tp1": 0.046835184,
+      "tp2": 0.048129072,
+      "amount": 95.68,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.04511,
+      "time": "2026-12-29 00:22",
+      "timestamp": 1798503734.6399763
+    }
+  ],
   "cooldown_until": 1798418101.508687
 }
