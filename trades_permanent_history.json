@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 959.6440200462998,
-  "total_profit_usdt": -40.3559799537002,
+  "current_balance": 954.9258547769824,
+  "total_profit_usdt": -45.07414522301755,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1438,6 +1438,22 @@
       "loss": -2.1994230015314074,
       "time": "2026-12-28 12:40",
       "timestamp": 1798461617.2887022
+    },
+    {
+      "symbol": "WLD/USDT",
+      "entry": 0.2495,
+      "exit": 0.24311280000000002,
+      "loss": -2.4494079999999934,
+      "time": "2026-12-29 11:50",
+      "timestamp": 1798545000.495003
+    },
+    {
+      "symbol": "CRV/USDT",
+      "entry": 0.1333,
+      "exit": 0.13013919999999998,
+      "loss": -2.268757269317343,
+      "time": "2026-12-29 11:50",
+      "timestamp": 1798545001.0071843
     }
   ],
   "open_trades": [
@@ -1484,34 +1500,6 @@
       "timestamp": 1798503777.531922
     },
     {
-      "symbol": "WLD/USDT",
-      "entry": 0.2495,
-      "sl": 0.24311280000000002,
-      "original_sl": 0.24311280000000002,
-      "tp1": 0.25971952,
-      "tp2": 0.2673841599999999,
-      "amount": 95.68,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.2495,
-      "time": "2026-12-29 02:01",
-      "timestamp": 1798509697.8735814
-    },
-    {
-      "symbol": "CRV/USDT",
-      "entry": 0.1333,
-      "sl": 0.13013919999999998,
-      "original_sl": 0.13013919999999998,
-      "tp1": 0.13835728000000003,
-      "tp2": 0.14215024000000007,
-      "amount": 95.68,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.1333,
-      "time": "2026-12-29 04:45",
-      "timestamp": 1798519555.0975266
-    },
-    {
       "symbol": "FLOW/USDT",
       "entry": 0.0119,
       "sl": 0.0115768,
@@ -1540,5 +1528,5 @@
       "timestamp": 1798519752.677507
     }
   ],
-  "cooldown_until": 1798418101.508687
+  "cooldown_until": 1798552201.0071843
 }
