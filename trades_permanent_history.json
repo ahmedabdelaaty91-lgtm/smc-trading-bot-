@@ -1531,6 +1531,20 @@
       "highest_price": 0.0119,
       "time": "2026-12-29 04:47",
       "timestamp": 1798519648.9174604
+    },
+    {
+      "symbol": "AR/USDT",
+      "entry": 2.062,
+      "sl": 1.999992,
+      "original_sl": 1.999992,
+      "tp1": 2.1612127999999995,
+      "tp2": 2.2356223999999996,
+      "amount": 95.68,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 2.062,
+      "time": "2026-12-29 04:49",
+      "timestamp": 1798519752.677507
     }
   ],
   "cooldown_until": 1798418101.508687
