@@ -1614,6 +1614,20 @@
       "highest_price": 0.3332,
       "time": "2026-12-30 06:01",
       "timestamp": 1798610484.9160752
+    },
+    {
+      "symbol": "EDU/USDT",
+      "entry": 0.0314,
+      "sl": 0.0303392,
+      "original_sl": 0.0303392,
+      "tp1": 0.03309727999999999,
+      "tp2": 0.03437023999999999,
+      "amount": 94.5,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.0314,
+      "time": "2026-12-30 06:01",
+      "timestamp": 1798610492.8529575
     }
   ],
   "cooldown_until": 1798559259.2267756
