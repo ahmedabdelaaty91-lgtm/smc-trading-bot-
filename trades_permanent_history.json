@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 940.8484337468071,
-  "total_profit_usdt": -59.151566253192925,
+  "current_balance": 937.7440576963869,
+  "total_profit_usdt": -62.2559423036131,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1525,6 +1525,14 @@
       "loss": -2.153171586206902,
       "time": "2026-12-30 18:51",
       "timestamp": 1798656708.7871366
+    },
+    {
+      "symbol": "APT/USDT",
+      "entry": 0.3332,
+      "exit": 0.32225420000000005,
+      "loss": -3.104376050420154,
+      "time": "2026-12-30 18:58",
+      "timestamp": 1798657134.5700881
     }
   ],
   "open_trades": [
@@ -1597,21 +1605,7 @@
       "highest_price": 1.427,
       "time": "2026-12-30 06:01",
       "timestamp": 1798610474.4411
-    },
-    {
-      "symbol": "APT/USDT",
-      "entry": 0.3332,
-      "sl": 0.32225420000000005,
-      "original_sl": 0.32225420000000005,
-      "tp1": 0.3507132799999999,
-      "tp2": 0.3638482399999999,
-      "amount": 94.5,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.3332,
-      "time": "2026-12-30 06:01",
-      "timestamp": 1798610484.9160752
     }
   ],
-  "cooldown_until": 1798663908.7871366
+  "cooldown_until": 1798664334.5700881
 }
