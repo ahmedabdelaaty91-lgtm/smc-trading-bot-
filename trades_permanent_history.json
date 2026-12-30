@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 944.9554276159361,
-  "total_profit_usdt": -55.04457238406397,
+  "current_balance": 950.6544397178468,
+  "total_profit_usdt": -49.345560282153144,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -492,6 +492,13 @@
       "exit": 0.110517,
       "profit": 2.8709497831325277,
       "time": "2026-12-29 05:39"
+    },
+    {
+      "symbol": "EDU/USDT",
+      "entry": 0.0314,
+      "exit": 0.03349,
+      "profit": 5.6990121019108235,
+      "time": "2026-12-30 12:52"
     }
   ],
   "losing_trades": [
@@ -1614,20 +1621,6 @@
       "highest_price": 0.3332,
       "time": "2026-12-30 06:01",
       "timestamp": 1798610484.9160752
-    },
-    {
-      "symbol": "EDU/USDT",
-      "entry": 0.0314,
-      "sl": 0.03349,
-      "original_sl": 0.0303392,
-      "tp1": 0.03309727999999999,
-      "tp2": 0.03437023999999999,
-      "amount": 47.25,
-      "tp1_hit": true,
-      "profit_locked": 2.5540280254777,
-      "highest_price": 0.034,
-      "time": "2026-12-30 06:01",
-      "timestamp": 1798610492.8529575
     }
   ],
   "cooldown_until": 1798559259.2267756
