@@ -1586,6 +1586,20 @@
       "highest_price": 0.5297,
       "time": "2026-12-30 06:00",
       "timestamp": 1798610413.2480547
+    },
+    {
+      "symbol": "ICP/USDT",
+      "entry": 1.427,
+      "sl": 1.391212,
+      "original_sl": 1.391212,
+      "tp1": 1.4842608000000004,
+      "tp2": 1.5272064000000005,
+      "amount": 94.5,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 1.427,
+      "time": "2026-12-30 06:01",
+      "timestamp": 1798610474.4411
     }
   ],
   "cooldown_until": 1798559259.2267756
