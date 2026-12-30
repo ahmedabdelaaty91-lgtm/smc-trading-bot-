@@ -1530,6 +1530,20 @@
       "highest_price": 48650.0,
       "time": "2026-12-30 06:00",
       "timestamp": 1798610403.2983153
+    },
+    {
+      "symbol": "SOL/USDT",
+      "entry": 60.23,
+      "sl": 58.90196,
+      "original_sl": 58.90196,
+      "tp1": 62.354863999999985,
+      "tp2": 63.94851199999998,
+      "amount": 94.5,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 60.23,
+      "time": "2026-12-30 06:00",
+      "timestamp": 1798610406.1139126
     }
   ],
   "cooldown_until": 1798559259.2267756
