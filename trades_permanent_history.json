@@ -1558,6 +1558,20 @@
       "highest_price": 0.1245,
       "time": "2026-12-30 06:00",
       "timestamp": 1798610408.6194587
+    },
+    {
+      "symbol": "DOGE/USDT",
+      "entry": 0.04674,
+      "sl": 0.04554872,
+      "original_sl": 0.04554872,
+      "tp1": 0.04864604799999999,
+      "tp2": 0.050075583999999985,
+      "amount": 94.5,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.04674,
+      "time": "2026-12-30 06:00",
+      "timestamp": 1798610410.9163637
     }
   ],
   "cooldown_until": 1798559259.2267756
