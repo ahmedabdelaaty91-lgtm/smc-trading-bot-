@@ -1593,6 +1593,20 @@
       "highest_price": 0.5297,
       "time": "2026-12-30 06:00",
       "timestamp": 1798610413.2480547
+    },
+    {
+      "symbol": "SAND/USDT",
+      "entry": 0.02883,
+      "sl": 0.02782424,
+      "original_sl": 0.02782424,
+      "tp1": 0.030439216000000005,
+      "tp2": 0.031646128,
+      "amount": 93.3,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.02883,
+      "time": "2026-12-30 23:06",
+      "timestamp": 1798671991.59251
     }
   ],
   "cooldown_until": 1798666273.1158996
