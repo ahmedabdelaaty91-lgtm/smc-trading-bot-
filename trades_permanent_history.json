@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 950.6544397178468,
-  "total_profit_usdt": -49.345560282153144,
+  "current_balance": 948.3674522826884,
+  "total_profit_usdt": -51.63254771731164,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1493,23 +1493,17 @@
       "loss": -2.59863663865547,
       "time": "2026-12-29 21:59",
       "timestamp": 1798581568.381243
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "MANA/USDT",
       "entry": 0.04511,
-      "sl": 0.044031759999999996,
-      "original_sl": 0.044031759999999996,
-      "tp1": 0.046835184,
-      "tp2": 0.048129072,
-      "amount": 95.68,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.04511,
-      "time": "2026-12-29 00:22",
-      "timestamp": 1798503734.6399763
-    },
+      "exit": 0.044031759999999996,
+      "loss": -2.2869874351585042,
+      "time": "2026-12-30 14:05",
+      "timestamp": 1798639502.028818
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "BOME/USDT",
       "entry": 0.0004604,
