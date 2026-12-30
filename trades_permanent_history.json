@@ -1618,14 +1618,14 @@
     {
       "symbol": "EDU/USDT",
       "entry": 0.0314,
-      "sl": 0.0303392,
+      "sl": 0.0314,
       "original_sl": 0.0303392,
       "tp1": 0.03309727999999999,
       "tp2": 0.03437023999999999,
-      "amount": 94.5,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.0314,
+      "amount": 47.25,
+      "tp1_hit": true,
+      "profit_locked": 2.5540280254777,
+      "highest_price": 0.034,
       "time": "2026-12-30 06:01",
       "timestamp": 1798610492.8529575
     }
