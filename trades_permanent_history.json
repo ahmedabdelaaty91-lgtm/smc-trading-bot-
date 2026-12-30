@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 948.3674522826884,
-  "total_profit_usdt": -51.63254771731164,
+  "current_balance": 940.8484337468071,
+  "total_profit_usdt": -59.151566253192925,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1501,23 +1501,33 @@
       "loss": -2.2869874351585042,
       "time": "2026-12-30 14:05",
       "timestamp": 1798639502.028818
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "BOME/USDT",
       "entry": 0.0004604,
-      "sl": 0.00044440939999999997,
-      "original_sl": 0.00044440939999999997,
-      "tp1": 0.00048598496000000014,
-      "tp2": 0.0005051736800000001,
-      "amount": 94.5,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.0004604,
-      "time": "2026-12-30 05:20",
-      "timestamp": 1798608011.4252663
+      "exit": 0.00044440939999999997,
+      "loss": -3.282171372719386,
+      "time": "2026-12-30 18:51",
+      "timestamp": 1798656706.594785
     },
+    {
+      "symbol": "SOL/USDT",
+      "entry": 60.23,
+      "exit": 58.90196,
+      "loss": -2.083675576954997,
+      "time": "2026-12-30 18:51",
+      "timestamp": 1798656707.223882
+    },
+    {
+      "symbol": "AMP/USDT",
+      "entry": 0.000435,
+      "exit": 0.000425148,
+      "loss": -2.153171586206902,
+      "time": "2026-12-30 18:51",
+      "timestamp": 1798656708.7871366
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "BTC/USDT",
       "entry": 48650.0,
@@ -1531,20 +1541,6 @@
       "highest_price": 48650.0,
       "time": "2026-12-30 06:00",
       "timestamp": 1798610403.2983153
-    },
-    {
-      "symbol": "SOL/USDT",
-      "entry": 60.23,
-      "sl": 58.90196,
-      "original_sl": 58.90196,
-      "tp1": 62.354863999999985,
-      "tp2": 63.94851199999998,
-      "amount": 94.5,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 60.23,
-      "time": "2026-12-30 06:00",
-      "timestamp": 1798610406.1139126
     },
     {
       "symbol": "ADA/USDT",
@@ -1615,21 +1611,7 @@
       "highest_price": 0.3332,
       "time": "2026-12-30 06:01",
       "timestamp": 1798610484.9160752
-    },
-    {
-      "symbol": "AMP/USDT",
-      "entry": 0.000435,
-      "sl": 0.000425148,
-      "original_sl": 0.000425148,
-      "tp1": 0.00045076320000000003,
-      "tp2": 0.0004625856000000001,
-      "amount": 95.07,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.000435,
-      "time": "2026-12-30 13:29",
-      "timestamp": 1798637387.123832
     }
   ],
-  "cooldown_until": 1798559259.2267756
+  "cooldown_until": 1798663908.7871366
 }
