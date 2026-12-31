@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 936.884280529937,
-  "total_profit_usdt": -63.11571947006303,
+  "current_balance": 940.7615510118646,
+  "total_profit_usdt": -59.2384489881353,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -506,6 +506,13 @@
       "exit": 50876.826,
       "profit": 3.918763139568354,
       "time": "2026-12-31 01:41"
+    },
+    {
+      "symbol": "ADA/USDT",
+      "entry": 0.1245,
+      "exit": 0.1295275,
+      "profit": 3.877270481927715,
+      "time": "2026-12-31 01:42"
     }
   ],
   "losing_trades": [
@@ -1559,20 +1566,6 @@
     }
   ],
   "open_trades": [
-    {
-      "symbol": "ADA/USDT",
-      "entry": 0.1245,
-      "sl": 0.1295275,
-      "original_sl": 0.12125699999999999,
-      "tp1": 0.12968880000000002,
-      "tp2": 0.13358040000000002,
-      "amount": 47.25,
-      "tp1_hit": true,
-      "profit_locked": 1.9692433734939838,
-      "highest_price": 0.1315,
-      "time": "2026-12-30 06:00",
-      "timestamp": 1798610408.6194587
-    },
     {
       "symbol": "DOT/USDT",
       "entry": 0.5297,
