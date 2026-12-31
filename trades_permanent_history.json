@@ -1684,6 +1684,20 @@
       "highest_price": 1.458,
       "time": "2026-12-31 01:13",
       "timestamp": 1798679621.0138044
+    },
+    {
+      "symbol": "APT/USDT",
+      "entry": 0.3364,
+      "sl": 0.3271444,
+      "original_sl": 0.3271444,
+      "tp1": 0.35120895999999996,
+      "tp2": 0.3623156799999999,
+      "amount": 93.69,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.3364,
+      "time": "2026-12-31 01:41",
+      "timestamp": 1798681317.0722797
     }
   ],
   "cooldown_until": 1798666273.1158996
