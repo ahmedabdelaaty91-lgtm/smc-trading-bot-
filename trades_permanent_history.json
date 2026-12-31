@@ -1649,6 +1649,20 @@
       "highest_price": 1.536,
       "time": "2026-12-31 01:00",
       "timestamp": 1798678827.035834
+    },
+    {
+      "symbol": "BOME/USDT",
+      "entry": 0.000459,
+      "sl": 0.0004448086,
+      "original_sl": 0.0004448086,
+      "tp1": 0.00048170624,
+      "tp2": 0.00049873592,
+      "amount": 93.3,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.000459,
+      "time": "2026-12-31 01:00",
+      "timestamp": 1798678830.6404414
     }
   ],
   "cooldown_until": 1798666273.1158996
