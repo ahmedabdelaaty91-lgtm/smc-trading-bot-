@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 940.7615510118646,
-  "total_profit_usdt": -59.2384489881353,
+  "current_balance": 935.7867687609656,
+  "total_profit_usdt": -64.21323123903437,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1563,6 +1563,22 @@
       "loss": -2.4085571245186057,
       "time": "2026-12-30 19:31",
       "timestamp": 1798659073.1158996
+    },
+    {
+      "symbol": "XRP/USDT",
+      "entry": 0.77141,
+      "exit": 0.75412872,
+      "loss": -2.0901251267160212,
+      "time": "2026-12-31 14:51",
+      "timestamp": 1798728710.3153021
+    },
+    {
+      "symbol": "BOME/USDT",
+      "entry": 0.000459,
+      "exit": 0.0004448086,
+      "loss": -2.8846571241830095,
+      "time": "2026-12-31 14:51",
+      "timestamp": 1798728712.0475535
     }
   ],
   "open_trades": [
@@ -1595,20 +1611,6 @@
       "timestamp": 1798671991.59251
     },
     {
-      "symbol": "XRP/USDT",
-      "entry": 0.77141,
-      "sl": 0.75412872,
-      "original_sl": 0.75412872,
-      "tp1": 0.7990600480000002,
-      "tp2": 0.8197975840000002,
-      "amount": 93.3,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.77141,
-      "time": "2026-12-31 01:00",
-      "timestamp": 1798678816.3303456
-    },
-    {
       "symbol": "DOGE/USDT",
       "entry": 0.04797,
       "sl": 0.04651678,
@@ -1635,20 +1637,6 @@
       "highest_price": 1.536,
       "time": "2026-12-31 01:00",
       "timestamp": 1798678827.035834
-    },
-    {
-      "symbol": "BOME/USDT",
-      "entry": 0.000459,
-      "sl": 0.0004448086,
-      "original_sl": 0.0004448086,
-      "tp1": 0.00048170624,
-      "tp2": 0.00049873592,
-      "amount": 93.3,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.000459,
-      "time": "2026-12-31 01:00",
-      "timestamp": 1798678830.6404414
     },
     {
       "symbol": "TWT/USDT",
@@ -1707,5 +1695,5 @@
       "timestamp": 1798681420.3684845
     }
   ],
-  "cooldown_until": 1798666273.1158996
+  "cooldown_until": 1798735912.0475535
 }
