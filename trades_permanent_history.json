@@ -1555,14 +1555,14 @@
     {
       "symbol": "BTC/USDT",
       "entry": 48650.0,
-      "sl": 48650.0,
+      "sl": 49957.23,
       "original_sl": 47519.9696,
       "tp1": 50458.04864000001,
       "tp2": 51814.08512000001,
       "amount": 47.25,
       "tp1_hit": true,
       "profit_locked": 1.7560184633093603,
-      "highest_price": 50594.8,
+      "highest_price": 50718.0,
       "time": "2026-12-30 06:00",
       "timestamp": 1798610403.2983153
     },
