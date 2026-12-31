@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 932.9655173903686,
-  "total_profit_usdt": -67.03448260963137,
+  "current_balance": 936.884280529937,
+  "total_profit_usdt": -63.11571947006303,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -499,6 +499,13 @@
       "exit": 0.03349,
       "profit": 5.6990121019108235,
       "time": "2026-12-30 12:52"
+    },
+    {
+      "symbol": "BTC/USDT",
+      "entry": 48650.0,
+      "exit": 50876.826,
+      "profit": 3.918763139568354,
+      "time": "2026-12-31 01:41"
     }
   ],
   "losing_trades": [
@@ -1552,20 +1559,6 @@
     }
   ],
   "open_trades": [
-    {
-      "symbol": "BTC/USDT",
-      "entry": 48650.0,
-      "sl": 50876.826,
-      "original_sl": 47519.9696,
-      "tp1": 50458.04864000001,
-      "tp2": 51814.08512000001,
-      "amount": 47.25,
-      "tp1_hit": true,
-      "profit_locked": 1.7560184633093603,
-      "highest_price": 51651.6,
-      "time": "2026-12-30 06:00",
-      "timestamp": 1798610403.2983153
-    },
     {
       "symbol": "ADA/USDT",
       "entry": 0.1245,
