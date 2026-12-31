@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 921.7192624962793,
-  "total_profit_usdt": -78.28073750372073,
+  "current_balance": 918.4644096346767,
+  "total_profit_usdt": -81.53559036532323,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1619,6 +1619,14 @@
       "loss": -3.1700077459333795,
       "time": "2026-12-31 16:29",
       "timestamp": 1798734588.364006
+    },
+    {
+      "symbol": "SAND/USDT",
+      "entry": 0.02883,
+      "exit": 0.02782424,
+      "loss": -3.2548528616025014,
+      "time": "2026-12-31 16:31",
+      "timestamp": 1798734674.8606477
     }
   ],
   "open_trades": [
@@ -1637,20 +1645,6 @@
       "timestamp": 1798610413.2480547
     },
     {
-      "symbol": "SAND/USDT",
-      "entry": 0.02883,
-      "sl": 0.02782424,
-      "original_sl": 0.02782424,
-      "tp1": 0.030439216000000005,
-      "tp2": 0.031646128,
-      "amount": 93.3,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.02883,
-      "time": "2026-12-30 23:06",
-      "timestamp": 1798671991.59251
-    },
-    {
       "symbol": "TWT/USDT",
       "entry": 0.2425,
       "sl": 0.2354282,
@@ -1665,5 +1659,5 @@
       "timestamp": 1798678893.3157048
     }
   ],
-  "cooldown_until": 1798741788.364006
+  "cooldown_until": 1798741874.8606477
 }
