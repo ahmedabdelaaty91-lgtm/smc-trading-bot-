@@ -1607,6 +1607,20 @@
       "highest_price": 0.02883,
       "time": "2026-12-30 23:06",
       "timestamp": 1798671991.59251
+    },
+    {
+      "symbol": "XRP/USDT",
+      "entry": 0.77141,
+      "sl": 0.75412872,
+      "original_sl": 0.75412872,
+      "tp1": 0.7990600480000002,
+      "tp2": 0.8197975840000002,
+      "amount": 93.3,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.77141,
+      "time": "2026-12-31 01:00",
+      "timestamp": 1798678816.3303456
     }
   ],
   "cooldown_until": 1798666273.1158996
