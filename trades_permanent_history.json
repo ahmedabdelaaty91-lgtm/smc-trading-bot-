@@ -1663,6 +1663,20 @@
       "highest_price": 0.000459,
       "time": "2026-12-31 01:00",
       "timestamp": 1798678830.6404414
+    },
+    {
+      "symbol": "TWT/USDT",
+      "entry": 0.2425,
+      "sl": 0.2354282,
+      "original_sl": 0.2354282,
+      "tp1": 0.25381487999999996,
+      "tp2": 0.26230104,
+      "amount": 93.3,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.2425,
+      "time": "2026-12-31 01:01",
+      "timestamp": 1798678893.3157048
     }
   ],
   "cooldown_until": 1798666273.1158996
