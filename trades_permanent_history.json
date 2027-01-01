@@ -1673,6 +1673,20 @@
       "highest_price": 0.00117,
       "time": "2027-01-01 13:33",
       "timestamp": 1798810387.457914
+    },
+    {
+      "symbol": "ZK/USDT",
+      "entry": 0.00676,
+      "sl": 0.0065369,
+      "original_sl": 0.0065369,
+      "tp1": 0.007116960000000001,
+      "tp2": 0.007384680000000001,
+      "amount": 91.49,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 0.00676,
+      "time": "2027-01-01 13:37",
+      "timestamp": 1798810623.854484
     }
   ],
   "cooldown_until": 1798741874.8606477
