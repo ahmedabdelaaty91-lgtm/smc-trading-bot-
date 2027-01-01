@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 914.8872554897084,
-  "total_profit_usdt": -85.11274451029152,
+  "current_balance": 912.8638404486126,
+  "total_profit_usdt": -87.13615955138744,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1643,23 +1643,17 @@
       "loss": -2.720820371134016,
       "time": "2027-01-01 11:58",
       "timestamp": 1798804700.4182146
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "INJ/USDT",
       "entry": 5.11,
-      "sl": 4.996986,
-      "original_sl": 4.996986,
-      "tp1": 5.2908224000000015,
-      "tp2": 5.426439200000002,
-      "amount": 91.49,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 5.11,
-      "time": "2027-01-01 13:11",
-      "timestamp": 1798809100.6266289
-    },
+      "exit": 4.996986,
+      "loss": -2.023415041095901,
+      "time": "2027-01-01 21:07",
+      "timestamp": 1798837656.0316398
+    }
+  ],
+  "open_trades": [
     {
       "symbol": "MANTRA/USDT",
       "entry": 0.00117,
