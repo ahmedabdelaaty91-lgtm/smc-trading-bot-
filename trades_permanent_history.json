@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 917.6080758608425,
-  "total_profit_usdt": -82.39192413915748,
+  "current_balance": 914.8872554897084,
+  "total_profit_usdt": -85.11274451029152,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1635,23 +1635,16 @@
       "loss": -0.8563337738342307,
       "time": "2026-12-31 22:00",
       "timestamp": 1798754426.5043108
-    }
-  ],
-  "open_trades": [
+    },
     {
       "symbol": "TWT/USDT",
       "entry": 0.2425,
-      "sl": 0.2354282,
-      "original_sl": 0.2354282,
-      "tp1": 0.25381487999999996,
-      "tp2": 0.26230104,
-      "amount": 93.3,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.2425,
-      "time": "2026-12-31 01:01",
-      "timestamp": 1798678893.3157048
+      "exit": 0.2354282,
+      "loss": -2.720820371134016,
+      "time": "2027-01-01 11:58",
+      "timestamp": 1798804700.4182146
     }
   ],
+  "open_trades": [],
   "cooldown_until": 1798741874.8606477
 }
