@@ -1,7 +1,7 @@
 {
   "starting_balance": 1000.0,
-  "current_balance": 912.8638404486126,
-  "total_profit_usdt": -87.13615955138744,
+  "current_balance": 909.8443997681392,
+  "total_profit_usdt": -90.15560023186083,
   "winning_trades": [
     {
       "symbol": "PEPE/USDT",
@@ -1651,6 +1651,14 @@
       "loss": -2.023415041095901,
       "time": "2027-01-01 21:07",
       "timestamp": 1798837656.0316398
+    },
+    {
+      "symbol": "ZK/USDT",
+      "entry": 0.00676,
+      "exit": 0.0065369,
+      "loss": -3.0194406804733775,
+      "time": "2027-01-01 21:19",
+      "timestamp": 1798838375.4693973
     }
   ],
   "open_trades": [
@@ -1667,21 +1675,7 @@
       "highest_price": 0.00117,
       "time": "2027-01-01 13:33",
       "timestamp": 1798810387.457914
-    },
-    {
-      "symbol": "ZK/USDT",
-      "entry": 0.00676,
-      "sl": 0.0065369,
-      "original_sl": 0.0065369,
-      "tp1": 0.007116960000000001,
-      "tp2": 0.007384680000000001,
-      "amount": 91.49,
-      "tp1_hit": false,
-      "profit_locked": 0.0,
-      "highest_price": 0.00676,
-      "time": "2027-01-01 13:37",
-      "timestamp": 1798810623.854484
     }
   ],
-  "cooldown_until": 1798741874.8606477
+  "cooldown_until": 1798845575.4693973
 }
