@@ -1645,6 +1645,21 @@
       "timestamp": 1798804700.4182146
     }
   ],
-  "open_trades": [],
+  "open_trades": [
+    {
+      "symbol": "INJ/USDT",
+      "entry": 5.11,
+      "sl": 4.996986,
+      "original_sl": 4.996986,
+      "tp1": 5.2908224000000015,
+      "tp2": 5.426439200000002,
+      "amount": 91.49,
+      "tp1_hit": false,
+      "profit_locked": 0.0,
+      "highest_price": 5.11,
+      "time": "2027-01-01 13:11",
+      "timestamp": 1798809100.6266289
+    }
+  ],
   "cooldown_until": 1798741874.8606477
 }
